@@ -1,0 +1,4243 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CONCERNFORAGIRLCHILD FOUNDATION — C.A.C.U.S. Foundation</title>
+    <meta
+      name="description"
+      content="Promoting Menstrual Hygiene, Dignity & Education for Every Girl Child. Every girl deserves a chance. Every girl deserves dignity. Website by Rainova Creative Media & Technologies, Abuja, Nigeria."
+    />
+    <meta property="og:title" content="CONCERNFORAGIRLCHILD FOUNDATION — C.A.C.U.S. Foundation" />
+    <meta
+      property="og:description"
+      content="Promoting Menstrual Hygiene, Dignity & Education for Every Girl Child. Every girl deserves a chance. Every girl deserves dignity. Website by Rainova Creative Media & Technologies, Abuja, Nigeria."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600&family=Poppins:wght@600&display=swap"
+    />
+    <style>
+      :root {
+        --paper: #e3e4e9;
+        --paper-edge: #cfd1d9;
+        --ink: #000000;
+        --ink-soft: rgba(0, 0, 0, 0.5);
+        --ink-body: rgba(0, 0, 0, 0.72);
+        --violet: #5b07fb;
+        --violet-deep: #4a00d6;
+        --white: #ffffff;
+        --surface: rgba(255, 255, 255, 0.66);
+        --surface-strong: rgba(255, 255, 255, 0.88);
+        --hairline: rgba(0, 0, 0, 0.09);
+        --gutter: clamp(20px, 3.2vw, 46px);
+        --display: clamp(40px, min(6.2vw, 11vh), 124px);
+        --font-heading: "Poppins", "Helvetica Neue", Arial, sans-serif;
+        --font-body: "Nunito", "Helvetica Neue", Arial, sans-serif;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: radial-gradient(
+          120% 95% at 58% 38%,
+          #e8e9ed 0%,
+          var(--paper) 46%,
+          var(--paper-edge) 100%
+        );
+        background-attachment: fixed;
+        color: var(--ink);
+        font-family: var(--font-body);
+        font-weight: 400;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+        overflow-x: hidden;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4 {
+        font-family: var(--font-heading);
+        font-weight: 600;
+      }
+
+      button,
+      input,
+      select,
+      textarea {
+        font-family: var(--font-body);
+        font-weight: 400;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      /* ===== HEADER / NAV ===== */
+      .nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 40;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 18px;
+        padding: 16px var(--gutter);
+        pointer-events: none;
+        transition: background-color 0.25s ease, border-color 0.25s ease;
+        animation: rise 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+      }
+
+      .nav.is-scrolled {
+        background: rgba(227, 228, 233, 0.86);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border-bottom: 1px solid var(--hairline);
+      }
+
+      .nav > * {
+        pointer-events: auto;
+      }
+
+      .nav__logo {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 16px;
+        font-weight: 500;
+        letter-spacing: -0.04em;
+        line-height: 1.1;
+        color: var(--ink);
+        text-decoration: none;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+
+      .nav__logo-img {
+        width: 38px;
+        height: 38px;
+        border-radius: 10px;
+        background: #000000;
+        object-fit: cover;
+        object-position: 50% 52%;
+        flex-shrink: 0;
+        border: 1px solid var(--hairline);
+        display: block;
+      }
+
+      .nav__logo-text {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .nav__logo-name {
+        font-family: var(--font-heading);
+        font-size: 14px;
+        font-weight: 600;
+        letter-spacing: -0.03em;
+      }
+
+      .nav__logo-sub {
+        font-family: var(--font-body);
+        font-size: 11px;
+        font-weight: 400;
+        letter-spacing: -0.01em;
+        color: var(--ink-soft);
+      }
+
+      .nav__links {
+        display: flex;
+        align-items: center;
+        gap: clamp(12px, 1.4vw, 22px);
+      }
+
+      .nav__link {
+        position: relative;
+        font-family: var(--font-body);
+        font-size: 15px;
+        font-weight: 400;
+        letter-spacing: -0.02em;
+        color: var(--ink-soft);
+        text-decoration: none;
+        white-space: nowrap;
+        padding: 6px 0;
+        transition: color 0.2s ease;
+      }
+
+      .nav__link:hover,
+      .nav__link[aria-current="page"] {
+        color: var(--ink);
+      }
+
+      .nav__link[aria-current="page"]::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 2px;
+        background: var(--violet);
+        border-radius: 999px;
+      }
+
+      .nav__actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex-shrink: 0;
+      }
+
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        height: 36px;
+        padding: 0 18px;
+        border: 0;
+        border-radius: 999px;
+        font-family: var(--font-body);
+        font-size: 15px;
+        font-weight: 400;
+        letter-spacing: -0.02em;
+        line-height: 1;
+        color: var(--white);
+        text-decoration: none;
+        white-space: nowrap;
+        cursor: pointer;
+        transition:
+          transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1),
+          background-color 0.2s,
+          color 0.2s,
+          border-color 0.2s;
+      }
+
+      .pill:hover {
+        transform: translateY(-1px);
+      }
+
+      .pill:active {
+        transform: scale(0.98);
+      }
+
+      .pill--menu {
+        background: var(--ink);
+        padding-left: 16px;
+      }
+
+      .pill--menu:hover {
+        background: #1b1b1f;
+      }
+
+      .pill--start {
+        background: var(--violet);
+      }
+
+      .pill--start:hover {
+        background: var(--violet-deep);
+      }
+
+      .pill--ghost {
+        background: transparent;
+        color: var(--ink);
+        border: 1px solid rgba(0, 0, 0, 0.18);
+      }
+
+      .pill--ghost:hover {
+        background: rgba(255, 255, 255, 0.55);
+        border-color: var(--ink);
+      }
+
+      .pill--ghost.is-active {
+        background: var(--ink);
+        color: var(--white);
+        border-color: var(--ink);
+      }
+
+      .nav__mobile-btn {
+        display: none;
+      }
+
+      .burger {
+        display: grid;
+        gap: 4px;
+        width: 22px;
+      }
+
+      .burger i {
+        display: block;
+        height: 1.5px;
+        background: currentColor;
+        border-radius: 1px;
+        transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+      }
+
+      .pill--menu:hover .burger i:first-child {
+        transform: translateX(-2px);
+      }
+
+      .pill--menu:hover .burger i:last-child {
+        transform: translateX(2px);
+      }
+
+      .nav__logo:focus-visible,
+      .nav__link:focus-visible,
+      .pill:focus-visible,
+      input:focus-visible,
+      select:focus-visible,
+      textarea:focus-visible,
+      button:focus-visible {
+        outline: 2px solid var(--violet);
+        outline-offset: 3px;
+      }
+
+      .pill--start:focus-visible {
+        outline-color: var(--ink);
+      }
+
+      /* Mobile Drawer */
+      .drawer {
+        position: fixed;
+        inset: 0;
+        z-index: 50;
+        display: none;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 24px var(--gutter) 32px;
+        background: radial-gradient(
+          120% 95% at 58% 38%,
+          #e8e9ed 0%,
+          var(--paper) 46%,
+          var(--paper-edge) 100%
+        );
+      }
+
+      .drawer.is-open {
+        display: flex;
+      }
+
+      .drawer__top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .drawer__links {
+        display: grid;
+        gap: 10px;
+        margin: 24px 0;
+      }
+
+      .drawer__link {
+        font-size: clamp(26px, 6vw, 38px);
+        font-weight: 500;
+        letter-spacing: -0.05em;
+        line-height: 1.15;
+        text-decoration: none;
+        color: var(--ink-soft);
+        transition: color 0.2s;
+      }
+
+      .drawer__link[aria-current="page"],
+      .drawer__link:hover {
+        color: var(--ink);
+      }
+
+      .drawer__link[aria-current="page"] {
+        color: var(--violet);
+      }
+
+      .drawer__foot {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        align-items: center;
+        justify-content: space-between;
+        padding-top: 18px;
+        border-top: 1px solid var(--hairline);
+        font-size: 14px;
+        color: var(--ink-soft);
+      }
+
+      /* ===== VIEWS ===== */
+      .page-view {
+        display: none;
+      }
+
+      .page-view.is-active {
+        display: block;
+      }
+
+      /* ===== HERO (HOME) ===== */
+      .hero {
+        position: relative;
+        height: 100vh;
+        height: 100svh;
+        min-height: 540px;
+        overflow: hidden;
+        isolation: isolate;
+      }
+
+      .hero__cloth {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        display: block;
+        z-index: 0;
+        touch-action: pan-y;
+        -webkit-tap-highlight-color: transparent;
+        outline: none;
+      }
+
+      .hero__cloth.is-over {
+        cursor: grab;
+      }
+
+      .hero__cloth.is-held {
+        cursor: grabbing;
+      }
+
+      .hero__cloth:focus-visible {
+        outline: 2px solid var(--violet);
+        outline-offset: -6px;
+      }
+
+      .hero__still {
+        position: absolute;
+        left: 40%;
+        top: 48.5%;
+        width: min(60vw, 76vh);
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+        border-radius: 24px;
+        transform: translate(-50%, -50%) rotate(5deg);
+        box-shadow: -18px 40px 70px rgba(20, 20, 40, 0.22);
+        display: none;
+      }
+
+      .hero.no-cloth .hero__still {
+        display: block;
+      }
+
+      .hero.no-cloth .hero__cloth {
+        display: none;
+      }
+
+      .hero__copy {
+        position: absolute;
+        z-index: 2;
+        left: 65%;
+        right: var(--gutter);
+        top: 50%;
+        transform: translateY(-50%);
+        pointer-events: none;
+      }
+
+      .hero__kicker {
+        margin: 0 0 12px;
+        font-family: var(--font-body);
+        font-size: 14px;
+        font-weight: 400;
+        letter-spacing: -0.01em;
+        color: var(--violet);
+        animation: rise 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+      }
+
+      .hero__title {
+        margin: 0;
+        font-family: var(--font-heading);
+        font-size: var(--display);
+        font-weight: 600;
+        line-height: 0.97;
+        letter-spacing: -0.045em;
+        color: var(--ink);
+        user-select: none;
+      }
+
+      .hero__title span {
+        display: block;
+        animation: rise 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+      }
+
+      .hero__title .soft {
+        color: var(--ink-soft);
+        animation-delay: 0.08s;
+      }
+
+      .hero__slogan {
+        margin: 16px 0 22px;
+        max-width: 34ch;
+        font-family: var(--font-body);
+        font-size: 17px;
+        font-weight: 400;
+        line-height: 1.65;
+        letter-spacing: -0.01em;
+        color: var(--ink-body);
+        animation: rise 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) 0.14s both;
+      }
+
+      .hero__cta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        pointer-events: auto;
+        animation: rise 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) 0.2s both;
+      }
+
+      @keyframes rise {
+        from {
+          opacity: 0;
+          transform: translate(0, 18px);
+        }
+        to {
+          opacity: 1;
+          transform: translate(0, 0);
+        }
+      }
+
+      /* ===== CONTENT SECTIONS (TEMPLATE STYLE) ===== */
+      .container {
+        width: 100%;
+        max-width: 1340px;
+        margin: 0 auto;
+        padding: 0 var(--gutter);
+      }
+
+      .page-header {
+        padding: clamp(104px, 14vh, 148px) 0 clamp(32px, 5vh, 52px);
+        border-bottom: 1px solid var(--hairline);
+      }
+
+      .page-eyebrow {
+        margin: 0 0 12px;
+        font-size: 13px;
+        font-weight: 500;
+        letter-spacing: -0.015em;
+        color: var(--violet);
+      }
+
+      .page-title {
+        margin: 0;
+        font-family: var(--font-heading);
+        font-size: clamp(38px, 6vw, 84px);
+        font-weight: 600;
+        line-height: 1.02;
+        letter-spacing: -0.04em;
+        color: var(--ink);
+        max-width: 18ch;
+      }
+
+      .page-lead {
+        margin: 18px 0 0;
+        max-width: 62ch;
+        font-family: var(--font-body);
+        font-size: clamp(16px, 1.3vw, 19px);
+        font-weight: 400;
+        line-height: 1.65;
+        letter-spacing: -0.01em;
+        color: var(--ink-body);
+      }
+
+      .section {
+        padding: clamp(48px, 7vh, 88px) 0;
+      }
+
+      .section--bordered {
+        border-top: 1px solid var(--hairline);
+      }
+
+      .split {
+        display: grid;
+        grid-template-columns: 1fr 1.25fr;
+        gap: clamp(24px, 4vw, 64px);
+        align-items: start;
+      }
+
+      .section-heading {
+        margin: 0;
+        font-family: var(--font-heading);
+        font-size: clamp(26px, 3.2vw, 44px);
+        font-weight: 600;
+        line-height: 1.08;
+        letter-spacing: -0.035em;
+      }
+
+      .section-heading .soft {
+        color: var(--ink-soft);
+      }
+
+      .prose {
+        margin: 0;
+        font-family: var(--font-body);
+        font-size: 17px;
+        font-weight: 400;
+        line-height: 1.7;
+        letter-spacing: -0.01em;
+        color: var(--ink-body);
+      }
+
+      .quote-card {
+        padding: clamp(28px, 4vw, 48px);
+        background: var(--surface);
+        border: 1px solid var(--hairline);
+        border-radius: 24px;
+      }
+
+      .quote-card blockquote {
+        margin: 0;
+        font-family: var(--font-heading);
+        font-size: clamp(22px, 2.5vw, 34px);
+        font-weight: 600;
+        line-height: 1.28;
+        letter-spacing: -0.03em;
+        color: var(--ink);
+      }
+
+      .quote-card__meta {
+        margin-top: 20px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        font-size: 14px;
+        color: var(--ink-soft);
+      }
+
+      /* Grids & Cards */
+      .cards-2 {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+      }
+
+      .cards-3 {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+      }
+
+      .cards-4 {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      .card {
+        display: flex;
+        flex-direction: column;
+        background: var(--surface);
+        border: 1px solid var(--hairline);
+        border-radius: 20px;
+        padding: clamp(22px, 2.5vw, 30px);
+        transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1), background-color 0.2s;
+      }
+
+      .card:hover {
+        background: var(--surface-strong);
+        transform: translateY(-2px);
+      }
+
+      .card__index {
+        font-family: var(--font-body);
+        font-size: 13px;
+        font-weight: 400;
+        letter-spacing: -0.01em;
+        color: var(--violet);
+        margin-bottom: 14px;
+      }
+
+      .card__title {
+        margin: 0 0 10px;
+        font-family: var(--font-heading);
+        font-size: 21px;
+        font-weight: 600;
+        letter-spacing: -0.025em;
+        line-height: 1.25;
+      }
+
+      .card__body {
+        margin: 0;
+        font-family: var(--font-body);
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 1.65;
+        letter-spacing: -0.005em;
+        color: var(--ink-body);
+      }
+
+      /* Projects Done Slideshow */
+      .slideshow {
+        position: relative;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        min-height: 360px;
+        max-height: 560px;
+        border-radius: 24px;
+        overflow: hidden;
+        border: 1px solid var(--hairline);
+        background: var(--paper-edge);
+        touch-action: pan-y;
+        user-select: none;
+      }
+
+      .slideshow__track {
+        position: relative;
+        width: 100%;
+        height: 100%;
+      }
+
+      .slideshow__slide {
+        position: absolute;
+        inset: 0;
+        opacity: 0;
+        transform: scale(1.015);
+        transition:
+          opacity 0.65s cubic-bezier(0.2, 0.8, 0.2, 1),
+          transform 0.75s cubic-bezier(0.2, 0.8, 0.2, 1);
+        pointer-events: none;
+      }
+
+      .slideshow__slide.is-active {
+        opacity: 1;
+        transform: scale(1);
+        pointer-events: auto;
+        z-index: 1;
+      }
+
+      .slideshow__img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 24px;
+        display: block;
+      }
+
+      .slideshow__overlay {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        padding: clamp(22px, 4vw, 44px);
+        background: linear-gradient(
+          to top,
+          rgba(0, 0, 0, 0.84) 0%,
+          rgba(0, 0, 0, 0.42) 48%,
+          rgba(0, 0, 0, 0.08) 100%
+        );
+        color: var(--white);
+      }
+
+      .slideshow__badge {
+        display: inline-flex;
+        align-items: center;
+        width: fit-content;
+        height: 26px;
+        padding: 0 12px;
+        border-radius: 999px;
+        background: #dc2626;
+        color: var(--white);
+        font-family: var(--font-body);
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.01em;
+        margin-bottom: 12px;
+      }
+
+      .slideshow__title {
+        margin: 0;
+        font-family: var(--font-heading);
+        font-size: clamp(22px, 3vw, 36px);
+        font-weight: 600;
+        line-height: 1.15;
+        letter-spacing: -0.03em;
+        color: var(--white);
+      }
+
+      .slideshow__meta {
+        margin: 6px 0 4px;
+        font-family: var(--font-body);
+        font-size: 15px;
+        font-weight: 400;
+        color: rgba(255, 255, 255, 0.86);
+      }
+
+      .slideshow__desc {
+        margin: 0;
+        max-width: 60ch;
+        font-family: var(--font-body);
+        font-size: 15px;
+        font-weight: 400;
+        line-height: 1.5;
+        color: rgba(255, 255, 255, 0.78);
+      }
+
+      .slideshow__arrow {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 3;
+        width: 40px;
+        height: 40px;
+        border-radius: 999px;
+        border: 1px solid rgba(255, 255, 255, 0.28);
+        background: rgba(0, 0, 0, 0.48);
+        color: var(--white);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        backdrop-filter: blur(8px);
+        transition: background-color 0.2s, transform 0.2s;
+      }
+
+      .slideshow__arrow:hover {
+        background: rgba(0, 0, 0, 0.78);
+      }
+
+      .slideshow__arrow--prev {
+        left: 16px;
+      }
+
+      .slideshow__arrow--next {
+        right: 16px;
+      }
+
+      .slideshow__dots {
+        position: absolute;
+        right: clamp(18px, 3vw, 36px);
+        bottom: clamp(18px, 3vw, 32px);
+        z-index: 3;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .slideshow__dot {
+        width: 9px;
+        height: 9px;
+        padding: 0;
+        border: 0;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.42);
+        cursor: pointer;
+        transition: width 0.25s ease, background-color 0.25s ease;
+      }
+
+      .slideshow__dot.is-active {
+        width: 24px;
+        background: var(--white);
+      }
+
+      .slideshow__footer {
+        margin-top: 22px;
+        display: flex;
+        justify-content: flex-start;
+      }
+
+      /* Project Cards */
+      .project-card {
+        overflow: hidden;
+        padding: 0;
+      }
+
+      .project-card__media {
+        position: relative;
+        aspect-ratio: 16 / 10;
+        overflow: hidden;
+        border-radius: 20px 20px 0 0;
+        background: var(--paper-edge);
+      }
+
+      .project-card__media img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+      }
+
+      .project-card:hover .project-card__media img {
+        transform: scale(1.03);
+      }
+
+      .project-card__content {
+        padding: 22px 24px 26px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        flex: 1;
+      }
+
+      .project-card__top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+
+      .status-badge {
+        display: inline-flex;
+        align-items: center;
+        height: 26px;
+        padding: 0 11px;
+        border-radius: 999px;
+        font-family: var(--font-body);
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0;
+      }
+
+      .status-badge--done {
+        background: #dc2626;
+        color: var(--white);
+      }
+
+      .status-badge--upcoming {
+        background: var(--violet);
+        color: var(--white);
+      }
+
+      .project-card__meta {
+        font-size: 14px;
+        color: var(--ink-soft);
+        letter-spacing: -0.01em;
+      }
+
+      /* Tabs & Filters */
+      .toolbar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-bottom: 28px;
+      }
+
+      /* Gallery */
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      .gallery-item {
+        position: relative;
+        aspect-ratio: 4 / 3;
+        border-radius: 18px;
+        overflow: hidden;
+        border: 1px solid var(--hairline);
+        background: var(--paper-edge);
+        padding: 0;
+        cursor: pointer;
+        text-align: left;
+      }
+
+      .gallery-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+      }
+
+      .gallery-item:hover img {
+        transform: scale(1.04);
+      }
+
+      .gallery-item__cap {
+        position: absolute;
+        inset: auto 0 0 0;
+        padding: 28px 16px 14px;
+        background: linear-gradient(to top, rgba(0, 0, 0, 0.72), transparent);
+        color: var(--white);
+        font-size: 13px;
+        letter-spacing: -0.015em;
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        align-items: flex-end;
+      }
+
+      .gallery-item__cat {
+        opacity: 0.78;
+        font-size: 11px;
+        white-space: nowrap;
+      }
+
+      /* Lightbox */
+      .lightbox {
+        position: fixed;
+        inset: 0;
+        z-index: 80;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        background: rgba(12, 12, 16, 0.92);
+        backdrop-filter: blur(8px);
+      }
+
+      .lightbox.is-open {
+        display: flex;
+      }
+
+      .lightbox__inner {
+        position: relative;
+        max-width: min(1000px, 92vw);
+        max-height: 86vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 14px;
+      }
+
+      .lightbox__img {
+        max-width: 100%;
+        max-height: 74vh;
+        border-radius: 16px;
+        object-fit: contain;
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+      }
+
+      .lightbox__caption {
+        color: var(--white);
+        font-size: 15px;
+        text-align: center;
+        letter-spacing: -0.015em;
+      }
+
+      .lightbox__controls {
+        position: fixed;
+        top: 20px;
+        right: 24px;
+        display: flex;
+        gap: 10px;
+      }
+
+      .lightbox__nav {
+        display: flex;
+        gap: 10px;
+      }
+
+      /* Impact Amount Cards & Forms */
+      .amount-card {
+        cursor: pointer;
+        text-align: left;
+      }
+
+      .amount-card.is-selected {
+        background: var(--ink);
+        color: var(--white);
+        border-color: var(--ink);
+      }
+
+      .amount-card.is-selected .card__index {
+        color: #c29dff;
+      }
+
+      .amount-card.is-selected .card__body {
+        color: rgba(255, 255, 255, 0.78);
+      }
+
+      .form-panel {
+        background: var(--surface-strong);
+        border: 1px solid var(--hairline);
+        border-radius: 24px;
+        padding: clamp(24px, 3vw, 38px);
+      }
+
+      .form-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      .field {
+        display: flex;
+        flex-direction: column;
+        gap: 7px;
+      }
+
+      .field--full {
+        grid-column: 1 / -1;
+      }
+
+      .field label {
+        font-family: var(--font-body);
+        font-size: 14px;
+        font-weight: 400;
+        letter-spacing: -0.01em;
+        color: var(--ink);
+      }
+
+      .field input,
+      .field select,
+      .field textarea {
+        width: 100%;
+        min-height: 46px;
+        padding: 11px 14px;
+        border-radius: 12px;
+        border: 1px solid rgba(0, 0, 0, 0.14);
+        background: var(--white);
+        color: var(--ink);
+        font-family: var(--font-body);
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 1.5;
+        letter-spacing: -0.005em;
+      }
+
+      .field textarea {
+        min-height: 116px;
+        resize: vertical;
+      }
+
+      .segmented {
+        display: inline-flex;
+        padding: 4px;
+        border-radius: 999px;
+        background: rgba(0, 0, 0, 0.06);
+        gap: 4px;
+      }
+
+      .segmented button {
+        border: 0;
+        background: transparent;
+        color: var(--ink-soft);
+        height: 32px;
+        padding: 0 16px;
+        border-radius: 999px;
+        font-family: var(--font-body);
+        font-size: 14px;
+        font-weight: 400;
+        letter-spacing: -0.01em;
+        cursor: pointer;
+      }
+
+      .segmented button.is-active {
+        background: var(--ink);
+        color: var(--white);
+      }
+
+      .bank-box {
+        background: var(--ink);
+        color: var(--white);
+        border-radius: 24px;
+        padding: clamp(24px, 3vw, 36px);
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+      }
+
+      .bank-box__label {
+        font-size: 12px;
+        color: rgba(255, 255, 255, 0.6);
+        letter-spacing: -0.01em;
+      }
+
+      .bank-box__value {
+        font-size: 20px;
+        font-weight: 500;
+        letter-spacing: -0.03em;
+        margin-top: 2px;
+      }
+
+      .bank-box__row {
+        padding-bottom: 14px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+      }
+
+      .bank-box__row:last-of-type {
+        border-bottom: 0;
+        padding-bottom: 0;
+      }
+
+      .form-feedback {
+        margin-top: 16px;
+        padding: 14px 16px;
+        border-radius: 14px;
+        background: rgba(91, 7, 251, 0.09);
+        border: 1px solid rgba(91, 7, 251, 0.25);
+        color: var(--ink);
+        font-size: 14px;
+        line-height: 1.5;
+        display: none;
+      }
+
+      .form-feedback.is-visible {
+        display: block;
+      }
+
+      .checkbox-row {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 14px;
+        color: var(--ink-body);
+        cursor: pointer;
+      }
+
+      .checkbox-row input {
+        width: 18px;
+        height: 18px;
+        accent-color: var(--violet);
+      }
+
+      /* ===== FOOTER ===== */
+      .footer {
+        border-top: 1px solid var(--hairline);
+        padding: clamp(44px, 6vh, 72px) 0 36px;
+        margin-top: 24px;
+      }
+
+      .footer__grid {
+        display: grid;
+        grid-template-columns: 1.4fr 1fr 1fr;
+        gap: clamp(24px, 4vw, 56px);
+      }
+
+      .footer__brand {
+        display: flex;
+        align-items: flex-start;
+        gap: 14px;
+      }
+
+      .footer__logo-img {
+        width: 48px;
+        height: 48px;
+        border-radius: 12px;
+        background: #000000;
+        object-fit: cover;
+        object-position: 50% 52%;
+        flex-shrink: 0;
+        border: 1px solid var(--hairline);
+        display: block;
+      }
+
+      .footer__title {
+        margin: 0 0 12px;
+        font-family: var(--font-heading);
+        font-size: 14px;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+        color: var(--ink);
+      }
+
+      .footer__links {
+        display: grid;
+        gap: 8px;
+      }
+
+      .footer__links a,
+      .footer__links span {
+        font-family: var(--font-body);
+        font-size: 15px;
+        font-weight: 400;
+        line-height: 1.6;
+        color: var(--ink-soft);
+        text-decoration: none;
+        letter-spacing: -0.01em;
+      }
+
+      .footer__links a:hover {
+        color: var(--ink);
+      }
+
+      .footer__bottom {
+        margin-top: 36px;
+        padding-top: 20px;
+        border-top: 1px solid var(--hairline);
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        justify-content: space-between;
+        font-size: 14px;
+        color: var(--ink-soft);
+      }
+
+      .footer__credit-wrap {
+        margin-top: 18px;
+        padding-top: 16px;
+        border-top: 1px solid var(--hairline);
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 10px 16px;
+        text-align: center;
+      }
+
+      .footer__credit {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2px;
+      }
+
+      .footer__credit-text {
+        font-family: var(--font-body);
+        font-size: 13px;
+        font-weight: 400;
+        line-height: 1.5;
+        color: var(--ink-soft);
+      }
+
+      .footer__credit-link {
+        color: inherit;
+        text-decoration: none;
+        font-weight: 500;
+        transition: color 0.2s ease, text-decoration-color 0.2s ease;
+      }
+
+      .footer__credit-link:hover {
+        color: var(--ink);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+        text-decoration-color: rgba(0, 0, 0, 0.35);
+      }
+
+      .footer__credit-tagline {
+        font-family: var(--font-body);
+        font-size: 12px;
+        font-weight: 400;
+        line-height: 1.45;
+        color: var(--ink-soft);
+        opacity: 0.85;
+      }
+
+      .footer__credit-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 6px 14px;
+        border-radius: 999px;
+        font-family: var(--font-body);
+        font-size: 12.5px;
+        font-weight: 500;
+        line-height: 1.2;
+        color: var(--ink-soft);
+        background: transparent;
+        border: 1px solid rgba(0, 0, 0, 0.18);
+        text-decoration: none;
+        white-space: nowrap;
+        transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+      }
+
+      .footer__credit-btn:hover {
+        color: var(--ink);
+        border-color: var(--ink);
+        background: rgba(255, 255, 255, 0.45);
+      }
+
+      .footer__credit-link:focus-visible,
+      .footer__credit-btn:focus-visible {
+        outline: 2px solid var(--violet);
+        outline-offset: 3px;
+        border-radius: 999px;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .nav,
+        .hero__kicker,
+        .hero__title span,
+        .hero__slogan,
+        .hero__cta {
+          animation: none;
+        }
+        .pill,
+        .burger i,
+        .card,
+        .project-card__media img,
+        .gallery-item img,
+        .slideshow__slide,
+        .slideshow__dot,
+        .footer__credit-link,
+        .footer__credit-btn {
+          transition: none;
+        }
+      }
+
+      /* ===== RESPONSIVE ===== */
+      @media (max-width: 1180px) {
+        .nav__links {
+          display: none;
+        }
+        .nav__mobile-btn {
+          display: inline-flex;
+        }
+      }
+
+      @media (max-width: 1099px), (max-aspect-ratio: 5/4) {
+        :root {
+          --display: clamp(36px, min(10vw, 8.8vh), 92px);
+        }
+        .hero {
+          min-height: 620px;
+        }
+        .hero__copy {
+          left: var(--gutter);
+          right: var(--gutter);
+          top: auto;
+          bottom: clamp(22px, 4vh, 42px);
+          transform: none;
+        }
+        .hero__slogan {
+          margin: 10px 0 16px;
+          font-size: 15px;
+        }
+        .hero__still {
+          left: 50%;
+          top: 38%;
+          width: min(74vw, 48vh);
+        }
+      }
+
+      @media (max-width: 960px) {
+        .split,
+        .cards-2,
+        .cards-3,
+        .cards-4,
+        .gallery-grid,
+        .footer__grid,
+        .form-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (max-width: 520px) {
+        .nav__logo-sub {
+          display: none;
+        }
+        .nav__start-desktop {
+          display: none;
+        }
+        .hero__kicker {
+          font-size: 12px;
+          margin-bottom: 8px;
+        }
+        .slideshow {
+          aspect-ratio: 4 / 5;
+          min-height: 380px;
+        }
+        .slideshow__arrow {
+          width: 34px;
+          height: 34px;
+        }
+        .slideshow__dots {
+          right: 20px;
+          bottom: 18px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- SHARED NAVIGATION -->
+    <header class="nav" id="siteNav">
+      <a class="nav__logo" href="#home" data-route="home" aria-label="Concernforagirlchild Foundation Home">
+        <img
+          class="nav__logo-img"
+          src="/assets/aistudio/IMG_20261207_182352_5ea095e9.jpg"
+          alt=""
+          decoding="async"
+        />
+        <span class="nav__logo-text">
+          <span class="nav__logo-name">CONCERNFORAGIRLCHILD</span>
+          <span class="nav__logo-sub">C.A.C.U.S. Foundation</span>
+        </span>
+      </a>
+
+      <nav class="nav__links" aria-label="Main navigation">
+        <a class="nav__link" href="#home" data-route="home">Home</a>
+        <a class="nav__link" href="#about" data-route="about">About</a>
+        <a class="nav__link" href="#our-work" data-route="our-work">Our Work</a>
+        <a class="nav__link" href="#projects" data-route="projects">Projects</a>
+        <a class="nav__link" href="#gallery" data-route="gallery">Gallery</a>
+        <a class="nav__link" href="#donate" data-route="donate">Donate</a>
+        <a class="nav__link" href="#partner" data-route="partner">Partner With Us</a>
+        <a class="nav__link" href="#voice" data-route="voice">Voice Your Concern</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button
+          class="pill pill--menu nav__mobile-btn"
+          id="menuToggle"
+          type="button"
+          aria-haspopup="true"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span class="burger" aria-hidden="true"><i></i><i></i><i></i></span>
+          Menu
+        </button>
+        <a class="pill pill--start nav__start-desktop" href="#donate" data-route="donate">
+          Donate Now
+        </a>
+      </div>
+    </header>
+
+    <!-- MOBILE DRAWER -->
+    <div class="drawer" id="mobileDrawer" aria-hidden="true">
+      <div class="drawer__top">
+        <span class="nav__logo">
+          <img
+            class="nav__logo-img"
+            src="/assets/aistudio/IMG_20261207_182352_5ea095e9.jpg"
+            alt=""
+            decoding="async"
+          />
+          <span class="nav__logo-name">C.A.C.U.S. Foundation</span>
+        </span>
+        <button class="pill pill--menu" id="drawerClose" type="button">Close</button>
+      </div>
+      <div class="drawer__links">
+        <a class="drawer__link" href="#home" data-route="home">Home</a>
+        <a class="drawer__link" href="#about" data-route="about">About</a>
+        <a class="drawer__link" href="#our-work" data-route="our-work">Our Work</a>
+        <a class="drawer__link" href="#projects" data-route="projects">Projects</a>
+        <a class="drawer__link" href="#gallery" data-route="gallery">Gallery</a>
+        <a class="drawer__link" href="#donate" data-route="donate">Donate</a>
+        <a class="drawer__link" href="#partner" data-route="partner">Partner With Us</a>
+        <a class="drawer__link" href="#voice" data-route="voice">Voice Your Concern</a>
+      </div>
+      <div class="drawer__foot">
+        <span>WhatsApp: 07016553889 · @concernforagirlchild</span>
+        <a class="pill pill--start" href="#donate" data-route="donate">Donate Now</a>
+      </div>
+    </div>
+
+    <main id="appMain">
+      <!-- ==================== HOME PAGE ==================== -->
+      <div class="page-view is-active" data-page="home">
+        <section class="hero" id="hero" aria-label="Concernforagirlchild Foundation">
+          <canvas
+            class="hero__cloth"
+            id="cloth"
+            role="img"
+            tabindex="-1"
+            aria-label="Interactive holographic foil cloth showing the Concernforagirlchild Foundation C.A.C.U.S. emblem. Grab it and tug it around."
+          ></canvas>
+          <img
+            class="hero__still"
+            id="still"
+            alt="Concernforagirlchild Foundation C.A.C.U.S. emblem"
+            decoding="async"
+            src="/assets/aistudio/IMG_20261207_182352_5ea095e9.jpg"
+          />
+          <div class="hero__copy">
+            <p class="hero__kicker">C.A.C.U.S. Foundation · Concernfor-AGirl-Child Using-Sanitarypad</p>
+            <h1 class="hero__title">
+              <span>Every girl</span>
+              <span class="soft">deserves</span>
+              <span class="soft">dignity</span>
+            </h1>
+            <p class="hero__slogan">
+              Promoting Menstrual Hygiene, Dignity &amp; Education for Every Girl Child.
+            </p>
+            <div class="hero__cta">
+              <a class="pill pill--start" href="#donate" data-route="donate">Donate Now</a>
+              <a class="pill pill--menu" href="#partner" data-route="partner">Partner With Us</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container split">
+            <div>
+              <p class="page-eyebrow">Who we serve</p>
+              <h2 class="section-heading">
+                Every girl deserves a chance.
+                <span class="soft">Every girl deserves dignity.</span>
+              </h2>
+            </div>
+            <div>
+              <p class="prose">
+                Concernforagirlchild Foundation is a non-governmental, humanitarian and girl-child
+                advocacy organisation committed to promoting the wellbeing, dignity, rights and
+                empowerment of the girl child, particularly those from less privileged and
+                vulnerable backgrounds.
+              </p>
+              <div style="margin-top: 24px; display: flex; flex-wrap: wrap; gap: 12px;">
+                <a class="pill pill--start" href="#donate" data-route="donate">Donate Now</a>
+                <a class="pill pill--ghost" href="#partner" data-route="partner">Partner With Us</a>
+                <a class="pill pill--ghost" href="#about" data-route="about">Read Our Story</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--bordered">
+          <div class="container">
+            <div class="quote-card">
+              <blockquote>
+                “A sanitary pad may look like a small gift, but to a girl who cannot afford one, it
+                can mean dignity, confidence, comfort and another opportunity to stay in school.”
+              </blockquote>
+              <div class="quote-card__meta">
+                <span>CONCERNFORAGIRLCHILD FOUNDATION (C.A.C.U.S. Foundation)</span>
+                <a class="pill pill--ghost" href="#our-work" data-route="our-work">Explore Our Work</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--bordered" aria-label="Projects We Have Done">
+          <div class="container">
+            <div style="margin-bottom: 24px;">
+              <p class="page-eyebrow">Completed Field Impact</p>
+              <h2 class="section-heading">Projects We Have Done</h2>
+            </div>
+
+            <div class="slideshow" id="doneSlideshow" role="region" aria-roledescription="carousel" aria-label="Projects We Have Done">
+              <div class="slideshow__track" id="doneSlideshowTrack"></div>
+              <button
+                class="slideshow__arrow slideshow__arrow--prev"
+                id="donePrev"
+                type="button"
+                aria-label="Previous project slide"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+              </button>
+              <button
+                class="slideshow__arrow slideshow__arrow--next"
+                id="doneNext"
+                type="button"
+                aria-label="Next project slide"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </button>
+              <div class="slideshow__dots" id="doneDots" role="tablist" aria-label="Choose a project slide"></div>
+            </div>
+
+            <div class="slideshow__footer">
+              <a class="pill pill--start" href="#projects" data-route="projects">View All Projects</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--bordered">
+          <div class="container">
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 28px;">
+              <div>
+                <p class="page-eyebrow">Our Work</p>
+                <h2 class="section-heading">Practical care. <span class="soft">Lasting change.</span></h2>
+              </div>
+              <a class="pill pill--ghost" href="#projects" data-route="projects">View Projects</a>
+            </div>
+            <div class="cards-4">
+              <article class="card">
+                <span class="card__index">01</span>
+                <h3 class="card__title">Free Sanitary Pad Distribution</h3>
+                <p class="card__body">Providing free sanitary pads to underprivileged girls.</p>
+              </article>
+              <article class="card">
+                <span class="card__index">02</span>
+                <h3 class="card__title">Menstrual Hygiene Sensitisation</h3>
+                <p class="card__body">
+                  Educating girls about menstruation, personal hygiene and reproductive health.
+                </p>
+              </article>
+              <article class="card">
+                <span class="card__index">03</span>
+                <h3 class="card__title">Girl-Child Advocacy</h3>
+                <p class="card__body">
+                  Promoting underserved communities with humanitarian assistance and awareness
+                  programmes.
+                </p>
+              </article>
+              <article class="card">
+                <span class="card__index">04</span>
+                <h3 class="card__title">Partnership and Collaboration</h3>
+                <p class="card__body">
+                  Working with government agencies, corporate organisations, individuals and
+                  development partners to improve the lives of girls.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ==================== ABOUT PAGE ==================== -->
+      <div class="page-view" data-page="about">
+        <div class="container">
+          <div class="page-header">
+            <p class="page-eyebrow">About C.A.C.U.S. Foundation</p>
+            <h1 class="page-title">Concernfor-AGirl-Child Using-Sanitarypad.</h1>
+            <p class="page-lead">
+              Promoting Menstrual Hygiene, Dignity &amp; Education for Every Girl Child.
+            </p>
+          </div>
+
+          <section class="section">
+            <div class="cards-2">
+              <article class="card">
+                <span class="card__index">Who we are</span>
+                <h2 class="card__title">Rooted in dignity and equal opportunity</h2>
+                <p class="card__body">
+                  Our foundation was established on the belief that every girl deserves access to
+                  quality education, good health, menstrual hygiene products, equal opportunities and
+                  a safe environment to grow, learn and achieve her dreams.
+                </p>
+              </article>
+              <article class="card">
+                <span class="card__index">The problem</span>
+                <h2 class="card__title">Breaking the barrier of period poverty</h2>
+                <p class="card__body">
+                  We recognise that period poverty, lack of menstrual health education, gender
+                  discrimination and limited access to basic necessities continue to affect the
+                  confidence, education and future of many young girls.
+                </p>
+              </article>
+              <article class="card">
+                <span class="card__index">Our approach</span>
+                <h2 class="card__title">Direct action across schools and communities</h2>
+                <p class="card__body">
+                  Through community outreaches, school sensitisation programmes, free sanitary pad
+                  distribution, advocacy campaigns and strategic partnerships, we work to ensure that
+                  no girl is left behind because of poverty or circumstances beyond her control.
+                </p>
+              </article>
+              <article class="card">
+                <span class="card__index">Our commitment</span>
+                <h2 class="card__title">No girl misses school for a pad</h2>
+                <p class="card__body">
+                  We want to build a society where no girl misses school because she cannot afford a
+                  sanitary pad, no girl feels ashamed of menstruation, and no girl is denied an
+                  opportunity to succeed because she comes from a disadvantaged background.
+                </p>
+              </article>
+            </div>
+          </section>
+
+          <section class="section section--bordered">
+            <div class="cards-2">
+              <article class="card">
+                <span class="card__index">Vision</span>
+                <h2 class="card__title">A valued and empowered future</h2>
+                <p class="card__body">
+                  A society where every girl child is valued, protected, empowered and given equal
+                  opportunities to fulfil her potential.
+                </p>
+              </article>
+              <article class="card">
+                <span class="card__index">Mission</span>
+                <h2 class="card__title">Health, education and advocacy</h2>
+                <p class="card__body">
+                  To promote the health, dignity, education and overall wellbeing of the girl child
+                  through advocacy, humanitarian support, menstrual hygiene education and empowerment
+                  initiatives.
+                </p>
+              </article>
+            </div>
+          </section>
+
+          <section class="section section--bordered">
+            <div class="quote-card">
+              <blockquote>
+                “Every girl deserves a chance. Every girl deserves dignity.”
+              </blockquote>
+              <div class="quote-card__meta">
+                <span>Corporate Affairs Commission Registered · Reg. No. 164401 (Abuja, 2021)</span>
+                <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                  <a class="pill pill--start" href="#donate" data-route="donate">Donate Now</a>
+                  <a class="pill pill--ghost" href="#partner" data-route="partner">Partner With Us</a>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <!-- ==================== OUR WORK PAGE ==================== -->
+      <div class="page-view" data-page="our-work">
+        <div class="container">
+          <div class="page-header">
+            <p class="page-eyebrow">Our Work</p>
+            <h1 class="page-title">Four pillars keeping girls in school.</h1>
+            <p class="page-lead">
+              From free sanitary pads in rural classrooms to national partnerships, every programme
+              centres the wellbeing and confidence of the girl child.
+            </p>
+          </div>
+
+          <section class="section">
+            <div class="cards-2">
+              <article class="card">
+                <span class="card__index">01 · Distribution</span>
+                <h2 class="card__title">Free Sanitary Pad Distribution</h2>
+                <p class="card__body">
+                  Providing free sanitary pads to underprivileged girls so menstruation never forces
+                  a student out of the classroom or into unsafe alternatives.
+                </p>
+              </article>
+              <article class="card">
+                <span class="card__index">02 · Education</span>
+                <h2 class="card__title">Menstrual Hygiene Sensitisation</h2>
+                <p class="card__body">
+                  Educating girls about menstruation, personal hygiene and reproductive health with
+                  open, shame-free demonstrations in schools and community halls.
+                </p>
+              </article>
+              <article class="card">
+                <span class="card__index">03 · Advocacy</span>
+                <h2 class="card__title">Girl-Child Advocacy</h2>
+                <p class="card__body">
+                  Promoting underserved communities with humanitarian assistance and awareness
+                  programmes that uphold the rights, protection and welfare of every girl.
+                </p>
+              </article>
+              <article class="card">
+                <span class="card__index">04 · Collaboration</span>
+                <h2 class="card__title">Partnership and Collaboration</h2>
+                <p class="card__body">
+                  Working with government agencies, corporate organisations, individuals and
+                  development partners to improve the lives of girls across Nigeria.
+                </p>
+              </article>
+            </div>
+          </section>
+
+          <section class="section section--bordered">
+            <div class="split">
+              <div>
+                <p class="page-eyebrow">Regional Impact</p>
+                <h2 class="section-heading">
+                  Adamawa State to the <span class="soft">Federal Capital Territory.</span>
+                </h2>
+              </div>
+              <div>
+                <p class="prose">
+                  Through our school and community outreach initiatives, including activities in
+                  Adamawa State and the Federal Capital Territory, we continue to advocate for
+                  menstrual dignity and equal opportunities for the girl child.
+                </p>
+                <div style="margin-top: 24px; display: flex; gap: 10px; flex-wrap: wrap;">
+                  <a class="pill pill--start" href="#projects" data-route="projects">Explore Projects</a>
+                  <a class="pill pill--ghost" href="#gallery" data-route="gallery">View Photo Gallery</a>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <!-- ==================== PROJECTS PAGE ==================== -->
+      <div class="page-view" data-page="projects">
+        <div class="container">
+          <div class="page-header">
+            <p class="page-eyebrow">Projects &amp; Outreaches</p>
+            <h1 class="page-title">Field action across Nigeria.</h1>
+            <p class="page-lead">
+              Explore our completed school and community outreach programmes and upcoming pad drives
+              across Adamawa State, the Federal Capital Territory, and partner states.
+            </p>
+          </div>
+
+          <section class="section">
+            <div class="toolbar" role="tablist" aria-label="Project status">
+              <button
+                class="pill pill--ghost is-active"
+                type="button"
+                role="tab"
+                aria-selected="true"
+                data-project-tab="completed"
+              >
+                Completed Projects
+              </button>
+              <button
+                class="pill pill--ghost"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-project-tab="upcoming"
+              >
+                Upcoming Projects
+              </button>
+            </div>
+            <div class="cards-2" id="projectsGrid"></div>
+          </section>
+        </div>
+      </div>
+
+      <!-- ==================== GALLERY PAGE ==================== -->
+      <div class="page-view" data-page="gallery">
+        <div class="container">
+          <div class="page-header">
+            <p class="page-eyebrow">Field Gallery</p>
+            <h1 class="page-title">Moments of dignity in action.</h1>
+            <p class="page-lead">
+              Photographs from our community outreaches, school sensitisation visits, sanitary pad
+              distributions and advocacy events. Click any photograph to inspect full screen.
+            </p>
+          </div>
+
+          <section class="section">
+            <div class="toolbar" role="group" aria-label="Filter gallery by category">
+              <button class="pill pill--ghost is-active" type="button" data-gallery-filter="All">
+                All
+              </button>
+              <button class="pill pill--ghost" type="button" data-gallery-filter="Outreaches">
+                Outreaches
+              </button>
+              <button class="pill pill--ghost" type="button" data-gallery-filter="School Visits">
+                School Visits
+              </button>
+              <button class="pill pill--ghost" type="button" data-gallery-filter="Pad Distribution">
+                Pad Distribution
+              </button>
+              <button class="pill pill--ghost" type="button" data-gallery-filter="Events">
+                Events
+              </button>
+            </div>
+            <div class="gallery-grid" id="galleryGrid"></div>
+          </section>
+        </div>
+      </div>
+
+      <!-- ==================== DONATE PAGE ==================== -->
+      <div class="page-view" data-page="donate">
+        <div class="container">
+          <div class="page-header">
+            <p class="page-eyebrow">Support a Girl Child</p>
+            <h1 class="page-title">Your donation gives a girl dignity and keeps her in school.</h1>
+            <p class="page-lead">
+              Every pack of sanitary pads restores confidence and prevents missed school days.
+              Choose an impact tier, pledge online, transfer directly, or donate pads in kind.
+            </p>
+          </div>
+
+          <section class="section">
+            <p class="page-eyebrow">Impact Tiers</p>
+            <div class="cards-4" id="impactAmounts">
+              <button class="card amount-card is-selected" type="button" data-amount="2500">
+                <span class="card__index">₦2,500</span>
+                <h2 class="card__title">2 Girls Supported</h2>
+                <p class="card__body">Provides sanitary pad packs for two schoolgirls for a month.</p>
+              </button>
+              <button class="card amount-card" type="button" data-amount="5000">
+                <span class="card__index">₦5,000</span>
+                <h2 class="card__title">4 Girls Supported</h2>
+                <p class="card__body">Supplies a full month of menstrual dignity for four girls.</p>
+              </button>
+              <button class="card amount-card" type="button" data-amount="15000">
+                <span class="card__index">₦15,000</span>
+                <h2 class="card__title">Classroom Pack</h2>
+                <p class="card__body">Equips 12 girls with sanitary pads and hygiene guides.</p>
+              </button>
+              <button class="card amount-card" type="button" data-amount="50000">
+                <span class="card__index">₦50,000</span>
+                <h2 class="card__title">School Outreach</h2>
+                <p class="card__body">Sponsors pads and sensitisation materials for an entire outreach.</p>
+              </button>
+            </div>
+          </section>
+
+          <section class="section section--bordered">
+            <div class="split">
+              <div class="form-panel">
+                <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 22px;">
+                  <h2 class="card__title" style="margin: 0; font-size: 24px;">Make a Donation</h2>
+                  <div class="segmented" role="group" aria-label="Donation frequency">
+                    <button class="is-active" type="button" data-freq="One-Time">One-Time</button>
+                    <button type="button" data-freq="Monthly">Monthly</button>
+                  </div>
+                </div>
+
+                <form id="donateForm" class="form-grid">
+                  <div class="field">
+                    <label for="donName">Full Name</label>
+                    <input id="donName" name="name" type="text" required placeholder="Amina Bello" />
+                  </div>
+                  <div class="field">
+                    <label for="donEmail">Email Address</label>
+                    <input id="donEmail" name="email" type="email" required placeholder="you@example.com" />
+                  </div>
+                  <div class="field">
+                    <label for="donPhone">Phone / WhatsApp</label>
+                    <input id="donPhone" name="phone" type="tel" required placeholder="07016553889" />
+                  </div>
+                  <div class="field">
+                    <label for="donAmount">Amount (₦)</label>
+                    <input id="donAmount" name="amount" type="number" min="500" required value="2500" />
+                  </div>
+                  <div class="field field--full">
+                    <label class="checkbox-row">
+                      <input type="checkbox" id="inKindToggle" />
+                      <span>I would like to donate sanitary pads in kind instead (or additionally)</span>
+                    </label>
+                  </div>
+                  <div class="field field--full" id="inKindDetails" style="display: none;">
+                    <label for="donInKindNote">In-Kind Pad Donation Details (Quantity, Brand &amp; Location)</label>
+                    <textarea
+                      id="donInKindNote"
+                      name="inKindNote"
+                      placeholder="e.g. 5 cartons of sanitary pads ready for pickup/drop-off in Abuja FCT or Yola, Adamawa State."
+                    ></textarea>
+                  </div>
+                  <div class="field field--full">
+                    <button class="pill pill--start" type="submit" style="height: 44px; width: fit-content;">
+                      Complete Donation Pledge
+                    </button>
+                  </div>
+                </form>
+                <div class="form-feedback" id="donateFeedback" role="status"></div>
+              </div>
+
+              <aside class="bank-box" aria-label="Direct transfer details">
+                <div>
+                  <span class="bank-box__label">Direct Transfer Details</span>
+                  <h2 style="margin: 6px 0 0; font-size: 24px; font-weight: 500; letter-spacing: -0.04em;">
+                    Bank &amp; Opay Transfer
+                  </h2>
+                </div>
+                <div class="bank-box__row">
+                  <div class="bank-box__label">Opay Account Number</div>
+                  <div class="bank-box__value">7016553889</div>
+                </div>
+                <div class="bank-box__row">
+                  <div class="bank-box__label">Bank / Wallet</div>
+                  <div class="bank-box__value">Opay Digital Services</div>
+                </div>
+                <div class="bank-box__row">
+                  <div class="bank-box__label">Commercial Bank (Editable Placeholder)</div>
+                  <div class="bank-box__value">[Bank Name] · [0000000000]</div>
+                </div>
+                <div class="bank-box__row">
+                  <div class="bank-box__label">Account Name</div>
+                  <div class="bank-box__value">CONCERNFORAGIRLCHILD FOUNDATION</div>
+                </div>
+                <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center;">
+                  <button class="pill pill--start" id="copyOpayBtn" type="button">
+                    Copy Opay Number
+                  </button>
+                  <span id="copyStatus" style="font-size: 13px; color: rgba(255,255,255,0.72);"></span>
+                </div>
+              </aside>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <!-- ==================== PARTNER WITH US PAGE ==================== -->
+      <div class="page-view" data-page="partner">
+        <div class="container">
+          <div class="page-header">
+            <p class="page-eyebrow">Collaboration &amp; Sponsorship</p>
+            <h1 class="page-title">Partner with us to keep every girl in school.</h1>
+            <p class="page-lead">
+              We invite individuals, philanthropists, corporate organisations, government
+              institutions and development partners to join us in creating a better future for the
+              girl child.
+            </p>
+          </div>
+
+          <section class="section">
+            <div class="cards-3" id="partnerTypeCards">
+              <button class="card amount-card is-selected" type="button" data-partner-type="Corporate">
+                <span class="card__index">Partner Type 01</span>
+                <h2 class="card__title">Corporate</h2>
+                <p class="card__body">
+                  CSR sponsorships, brand-backed pad drives, and workplace menstrual health campaigns.
+                </p>
+              </button>
+              <button class="card amount-card" type="button" data-partner-type="Government">
+                <span class="card__index">Partner Type 02</span>
+                <h2 class="card__title">Government</h2>
+                <p class="card__body">
+                  Public school access, state ministry collaborations, and policy advocacy.
+                </p>
+              </button>
+              <button class="card amount-card" type="button" data-partner-type="Individual">
+                <span class="card__index">Partner Type 03</span>
+                <h2 class="card__title">Individual</h2>
+                <p class="card__body">
+                  Philanthropists, volunteers, and monthly champions supporting local outreaches.
+                </p>
+              </button>
+              <button class="card amount-card" type="button" data-partner-type="Development Partner">
+                <span class="card__index">Partner Type 04</span>
+                <h2 class="card__title">Development Partner</h2>
+                <p class="card__body">
+                  NGOs, multilateral agencies, and grantmakers scaling menstrual dignity programmes.
+                </p>
+              </button>
+              <button class="card amount-card" type="button" data-partner-type="In-Kind">
+                <span class="card__index">Partner Type 05</span>
+                <h2 class="card__title">In-Kind</h2>
+                <p class="card__body">
+                  Direct donations of sanitary pads, hygiene kits, printing, or logistics support.
+                </p>
+              </button>
+            </div>
+          </section>
+
+          <section class="section section--bordered">
+            <div class="split">
+              <div>
+                <p class="page-eyebrow">Partnership Proposal</p>
+                <h2 class="section-heading">
+                  Let’s build <span class="soft">lasting impact together.</span>
+                </h2>
+                <p class="prose" style="margin-top: 16px;">
+                  Select a partnership category above or tell us how your organisation would like to
+                  support school visits in Adamawa State, the FCT, or other communities.
+                </p>
+              </div>
+              <div class="form-panel">
+                <form id="partnerForm" class="form-grid">
+                  <div class="field">
+                    <label for="partOrg">Name / Organisation</label>
+                    <input id="partOrg" name="org" type="text" required placeholder="Organisation or Full Name" />
+                  </div>
+                  <div class="field">
+                    <label for="partType">Partnership Type</label>
+                    <select id="partType" name="type">
+                      <option value="Corporate">Corporate</option>
+                      <option value="Government">Government</option>
+                      <option value="Individual">Individual</option>
+                      <option value="Development Partner">Development Partner</option>
+                      <option value="In-Kind">In-Kind</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="partEmail">Email Address</label>
+                    <input id="partEmail" name="email" type="email" required placeholder="partnerships@organisation.org" />
+                  </div>
+                  <div class="field">
+                    <label for="partPhone">Phone / WhatsApp</label>
+                    <input id="partPhone" name="phone" type="tel" required placeholder="07016553889" />
+                  </div>
+                  <div class="field field--full">
+                    <label for="partNotes">How would you like to collaborate?</label>
+                    <textarea
+                      id="partNotes"
+                      name="notes"
+                      required
+                      placeholder="Share your target region, school outreach goals, or in-kind contribution."
+                    ></textarea>
+                  </div>
+                  <div class="field field--full">
+                    <button class="pill pill--start" type="submit" style="height: 44px; width: fit-content;">
+                      Submit Partnership Inquiry
+                    </button>
+                  </div>
+                </form>
+                <div class="form-feedback" id="partnerFeedback" role="status"></div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <!-- ==================== VOICE YOUR CONCERN PAGE ==================== -->
+      <div class="page-view" data-page="voice">
+        <div class="container">
+          <div class="page-header">
+            <p class="page-eyebrow">Safe Reporting &amp; Outreach Requests</p>
+            <h1 class="page-title">Your Voice Matters.</h1>
+            <p class="page-lead">
+              Are you a student, teacher, parent, or community member witnessing period poverty,
+              school absenteeism, or girls needing urgent menstrual hygiene support? Share a
+              concern confidentially or request an outreach team visit.
+            </p>
+          </div>
+
+          <section class="section">
+            <div class="split">
+              <div>
+                <div class="card" style="margin-bottom: 18px;">
+                  <span class="card__index">Direct Helpline</span>
+                  <h2 class="card__title">WhatsApp: 07016553889</h2>
+                  <p class="card__body">
+                    Reach our outreach coordination desk directly on WhatsApp or follow
+                    @concernforagirlchild for urgent community requests.
+                  </p>
+                </div>
+                <div class="card">
+                  <span class="card__index">Confidentiality</span>
+                  <h2 class="card__title">Anonymous submissions welcome</h2>
+                  <p class="card__body">
+                    You do not need to share your name if you prefer to stay anonymous. Tell us the
+                    school, community, or support needed and our team will review promptly.
+                  </p>
+                </div>
+              </div>
+
+              <div class="form-panel">
+                <form id="voiceForm" class="form-grid">
+                  <div class="field field--full">
+                    <label class="checkbox-row">
+                      <input type="checkbox" id="voiceAnon" />
+                      <span>Submit anonymously (hide my name and personal contact)</span>
+                    </label>
+                  </div>
+                  <div class="field" id="voiceNameWrap">
+                    <label for="voiceName">Your Name (Optional)</label>
+                    <input id="voiceName" name="name" type="text" placeholder="Your name" />
+                  </div>
+                  <div class="field" id="voiceContactWrap">
+                    <label for="voiceContact">Phone or Email (Optional)</label>
+                    <input id="voiceContact" name="contact" type="text" placeholder="07016553889 or email" />
+                  </div>
+                  <div class="field">
+                    <label for="voiceCategory">Concern Category</label>
+                    <select id="voiceCategory" name="category">
+                      <option value="Free Sanitary Pad Request">Free Sanitary Pad Request</option>
+                      <option value="School Sensitisation Visit">School Sensitisation Visit</option>
+                      <option value="Period Poverty / Absenteeism">Period Poverty / Absenteeism</option>
+                      <option value="Girl-Child Welfare & Advocacy">Girl-Child Welfare &amp; Advocacy</option>
+                      <option value="Other Concern">Other Concern</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="voiceLocation">State / School / Community</label>
+                    <input
+                      id="voiceLocation"
+                      name="location"
+                      type="text"
+                      required
+                      placeholder="e.g. Bwari, FCT Abuja or Yola, Adamawa State"
+                    />
+                  </div>
+                  <div class="field field--full">
+                    <label for="voiceMessage">Describe the concern or support needed</label>
+                    <textarea
+                      id="voiceMessage"
+                      name="message"
+                      required
+                      placeholder="Share details about the girls, school, or community needing support."
+                    ></textarea>
+                  </div>
+                  <div class="field field--full">
+                    <button class="pill pill--start" type="submit" style="height: 44px; width: fit-content;">
+                      Send Concern Confidentially
+                    </button>
+                  </div>
+                </form>
+                <div class="form-feedback" id="voiceFeedback" role="status"></div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <!-- SHARED FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__brand">
+            <img
+              class="footer__logo-img"
+              src="/assets/aistudio/IMG_20261207_182352_5ea095e9.jpg"
+              alt="Concernforagirlchild Foundation C.A.C.U.S. logo"
+              decoding="async"
+            />
+            <div>
+              <h2 class="footer__title">CONCERNFORAGIRLCHILD FOUNDATION</h2>
+              <p class="card__body" style="max-width: 38ch;">
+                C.A.C.U.S. Foundation (“Concernfor-AGirl-Child Using-Sanitarypad”). Promoting
+                Menstrual Hygiene, Dignity &amp; Education for Every Girl Child.
+              </p>
+            </div>
+          </div>
+          <div>
+            <h2 class="footer__title">Navigation</h2>
+            <div class="footer__links">
+              <a href="#home" data-route="home">Home</a>
+              <a href="#about" data-route="about">About</a>
+              <a href="#our-work" data-route="our-work">Our Work</a>
+              <a href="#projects" data-route="projects">Projects</a>
+              <a href="#gallery" data-route="gallery">Gallery</a>
+              <a href="#donate" data-route="donate">Donate</a>
+              <a href="#partner" data-route="partner">Partner With Us</a>
+              <a href="#voice" data-route="voice">Voice Your Concern</a>
+            </div>
+          </div>
+          <div>
+            <h2 class="footer__title">Contact &amp; Support</h2>
+            <div class="footer__links">
+              <a href="https://wa.me/2347016553889" target="_blank" rel="noopener">WhatsApp: 07016553889</a>
+              <a href="#donate" data-route="donate">Donation: Opay – 7016553889</a>
+              <span>Social Media: @concernforagirlchild</span>
+              <span>CAC Reg. No. 164401 · Abuja, Nigeria</span>
+            </div>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <span>Every girl deserves a chance. Every girl deserves dignity.</span>
+          <span>© Concernforagirlchild Foundation (C.A.C.U.S. Foundation)</span>
+        </div>
+        <div class="footer__credit-wrap">
+          <div class="footer__credit">
+            <span class="footer__credit-text">
+              Website designed &amp; developed by
+              <a
+                class="footer__credit-link"
+                href="https://wa.me/2348109599385"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Rainova Creative Media &amp; Technologies</a
+              >
+            </span>
+            <span class="footer__credit-tagline">Creating Today. Innovating Tomorrow.</span>
+          </div>
+          <a
+            class="footer__credit-btn"
+            href="https://wa.me/2348109599385?text=Hi%20Rainova%2C%20I%20saw%20your%20work%20on%20the%20Concernforagirlchild%20Foundation%20website%20and%20I%20would%20like%20a%20website%20too."
+            target="_blank"
+            rel="noopener noreferrer"
+            >Get a website like this</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <!-- GALLERY LIGHTBOX -->
+    <div
+      class="lightbox"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Photo lightbox"
+      aria-hidden="true"
+    >
+      <div class="lightbox__controls">
+        <button class="pill pill--menu" id="lightboxClose" type="button">Close</button>
+      </div>
+      <div class="lightbox__inner">
+        <img class="lightbox__img" id="lightboxImg" src="" alt="" />
+        <div class="lightbox__caption" id="lightboxCaption"></div>
+        <div class="lightbox__nav">
+          <button class="pill pill--menu" id="lightboxPrev" type="button">Previous</button>
+          <button class="pill pill--start" id="lightboxNext" type="button">Next</button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        /* ==================== DATA ==================== */
+        const PROJECTS_DONE_SLIDES = [
+          {
+            title: "Free Sanitary Pad Distribution",
+            location: "Adamawa State",
+            description:
+              "Delivered free sanitary pad packs to underprivileged schoolgirls across Adamawa State communities.",
+            image: "/assets/aistudio/IMG-20261207-WA0057_11d84854.jpg"
+          },
+          {
+            title: "Menstrual Hygiene Sensitisation",
+            location: "School Outreach, Federal Capital Territory",
+            description:
+              "Educated students on menstrual health, personal hygiene and period dignity without shame.",
+            image: "/assets/aistudio/IMG-20261207-WA0040_86b52e91.jpg"
+          },
+          {
+            title: "Girl-Child Advocacy",
+            location: "Community Outreach",
+            description:
+              "Advocated for girls' rights, school retention and safe humanitarian support in underserved areas.",
+            image: "/assets/aistudio/IMG-20261207-WA0048_86c73782.jpg"
+          },
+          {
+            title: "Partnership Visit",
+            location: "Development Partners",
+            description:
+              "Collaborated with partners and sponsors to mobilise sanitary pad supplies for vulnerable girls.",
+            image: "/assets/aistudio/IMG-20261207-WA0060_aaf35305.jpg"
+          }
+        ];
+
+        const PROJECTS_DATA = {
+          completed: [
+            {
+              title: "Free Sanitary Pad Distribution",
+              location: "Adamawa State",
+              date: "Completed",
+              status: "Completed",
+              image: "/assets/aistudio/IMG-20261207-WA0057_11d84854.jpg",
+              description:
+                "Provided free sanitary pad packs to underprivileged girls across Adamawa State communities so they stay confident in school."
+            },
+            {
+              title: "Menstrual Hygiene Sensitisation",
+              location: "School Outreach, Federal Capital Territory",
+              date: "Completed",
+              status: "Completed",
+              image: "/assets/aistudio/IMG-20261207-WA0040_86b52e91.jpg",
+              description:
+                "Conducted live menstrual hygiene education and distributed free sanitary pads to students in FCT Abuja schools."
+            },
+            {
+              title: "Girl-Child Advocacy",
+              location: "Community Outreach",
+              date: "Completed",
+              status: "Completed",
+              image: "/assets/aistudio/IMG-20261207-WA0048_86c73782.jpg",
+              description:
+                "Delivered community awareness programmes upholding the rights, dignity, protection and education of the girl child."
+            },
+            {
+              title: "Partnership Visit",
+              location: "Development Partners",
+              date: "Completed",
+              status: "Completed",
+              image: "/assets/aistudio/IMG-20261207-WA0060_aaf35305.jpg",
+              description:
+                "Mobilised cartons of sanitary pads and outreach support alongside corporate, community and development partners."
+            }
+          ],
+          upcoming: [
+            {
+              title: "Adamawa Rural Schools Expansion Outreach",
+              location: "Mubi & Numan Zones, Adamawa State",
+              date: "Q1 2026 (Placeholder)",
+              status: "Upcoming",
+              image: "/assets/aistudio/IMG-20261207-WA0057_11d84854.jpg",
+              description:
+                "Planned multi-school outreach delivering 3,000+ sanitary pad packs and reproductive health workshops for rural secondary school girls."
+            },
+            {
+              title: "FCT Abuja Back-to-School Dignity Drive",
+              location: "Area Councils, Federal Capital Territory",
+              date: "Q2 2026 (Placeholder)",
+              status: "Upcoming",
+              image: "/assets/aistudio/IMG-20261207-WA0060_aaf35305.jpg",
+              description:
+                "Collaborative campaign with corporate and individual sponsors to keep vulnerable girls in school throughout the academic term."
+            }
+          ]
+        };
+
+        const GALLERY_DATA = [
+          {
+            src: "/assets/aistudio/IMG-20261207-WA0060_aaf35305.jpg",
+            category: "Events",
+            caption: "C.A.C.U.S. Foundation outreach team with sanitary pad supplies"
+          },
+          {
+            src: "/assets/aistudio/IMG-20261207-WA0040_86b52e91.jpg",
+            category: "School Visits",
+            caption: "Menstrual hygiene demonstration at G.D.S.S. Bwari, FCT Abuja"
+          },
+          {
+            src: "/assets/aistudio/IMG-20261207-WA0030_ec4a915c.jpg",
+            category: "Pad Distribution",
+            caption: "Distributing free sanitary pads to students during school outreach"
+          },
+          {
+            src: "/assets/aistudio/IMG-20261207-WA0048_86c73782.jpg",
+            category: "School Visits",
+            caption: "Interactive menstrual health sensitisation session with schoolgirls"
+          },
+          {
+            src: "/assets/aistudio/IMG-20261207-WA0057_11d84854.jpg",
+            category: "Pad Distribution",
+            caption: "Volunteer carrying sanitary pad packs for community distribution"
+          },
+          {
+            src: "/assets/aistudio/IMG-20261207-WA0047_77fc154c.jpg",
+            category: "Pad Distribution",
+            caption: "Student holding her sanitary pad pack during school outreach"
+          },
+          {
+            src: "/assets/aistudio/IMG-20261207-WA0044_59414559.jpg",
+            category: "Events",
+            caption: "Foundation coordinators leading a community awareness rally"
+          },
+          {
+            src: "/assets/aistudio/IMG-20261207-WA0029_dd8fce1b.jpg",
+            category: "Pad Distribution",
+            caption: "Prepared sanitary pad cartons for state outreach distribution"
+          },
+          {
+            src: "/assets/aistudio/IMG-20261207-WA0058_514bb96a.jpg",
+            category: "Outreaches",
+            caption: "Community outreach station with foundation banner and pad packs"
+          },
+          {
+            src: "/assets/aistudio/IMG-20261207-WA0039_298d6ebb.jpg",
+            category: "Outreaches",
+            caption: "F.C.T. Abuja outreach volunteer coordinating school arrival"
+          },
+          {
+            src: "/assets/aistudio/IMG-20261207-WA0038_d1aa43d1.jpg",
+            category: "Outreaches",
+            caption: "Foundation advocate on ground during community engagement"
+          },
+          {
+            src: "/assets/aistudio/IMG-20261207-WA0031_6b0ef368.jpg",
+            category: "School Visits",
+            caption: "Volunteer preparing for student sensitisation talk"
+          }
+        ];
+
+        /* ==================== ROUTING & DRAWER ==================== */
+        const VALID_ROUTES = [
+          "home",
+          "about",
+          "our-work",
+          "projects",
+          "gallery",
+          "donate",
+          "partner",
+          "voice"
+        ];
+        const pages = document.querySelectorAll(".page-view");
+        const navLinks = document.querySelectorAll("[data-route]");
+        const siteNav = document.getElementById("siteNav");
+        const drawer = document.getElementById("mobileDrawer");
+        const menuToggle = document.getElementById("menuToggle");
+        const drawerClose = document.getElementById("drawerClose");
+
+        let currentRoute = "home";
+
+        function setDrawer(open) {
+          drawer.classList.toggle("is-open", open);
+          drawer.setAttribute("aria-hidden", open ? "false" : "true");
+          menuToggle.setAttribute("aria-expanded", open ? "true" : "false");
+          document.body.style.overflow = open ? "hidden" : "";
+        }
+
+        menuToggle.addEventListener("click", function () {
+          setDrawer(true);
+        });
+        drawerClose.addEventListener("click", function () {
+          setDrawer(false);
+        });
+
+        function navigateTo(route, pushHash) {
+          if (!VALID_ROUTES.includes(route)) route = "home";
+          currentRoute = route;
+
+          pages.forEach(function (el) {
+            el.classList.toggle("is-active", el.getAttribute("data-page") === route);
+          });
+
+          navLinks.forEach(function (el) {
+            if (el.classList.contains("nav__link") || el.classList.contains("drawer__link")) {
+              if (el.getAttribute("data-route") === route) {
+                el.setAttribute("aria-current", "page");
+              } else {
+                el.removeAttribute("aria-current");
+              }
+            }
+          });
+
+          setDrawer(false);
+          if (pushHash) {
+            window.location.hash = "#" + route;
+          }
+          window.scrollTo({ top: 0, behavior: "auto" });
+
+          if (route === "home" && window.__clothSync) {
+            window.__clothSync();
+          }
+        }
+
+        document.addEventListener("click", function (e) {
+          const trigger = e.target.closest("[data-route]");
+          if (!trigger) return;
+          e.preventDefault();
+          const route = trigger.getAttribute("data-route");
+          navigateTo(route, true);
+        });
+
+        window.addEventListener("hashchange", function () {
+          const hash = (window.location.hash || "#home").replace("#", "");
+          navigateTo(hash, false);
+        });
+
+        window.addEventListener("scroll", function () {
+          siteNav.classList.toggle("is-scrolled", window.scrollY > 18);
+        });
+
+        /* ==================== PROJECTS WE HAVE DONE SLIDESHOW ==================== */
+        const doneSlideshow = document.getElementById("doneSlideshow");
+        const doneTrack = document.getElementById("doneSlideshowTrack");
+        const doneDots = document.getElementById("doneDots");
+        const donePrev = document.getElementById("donePrev");
+        const doneNext = document.getElementById("doneNext");
+        let doneIndex = 0;
+        let doneTimer = null;
+
+        function renderDoneSlideshow() {
+          doneTrack.innerHTML = PROJECTS_DONE_SLIDES.map(function (slide, idx) {
+            return (
+              '<div class="slideshow__slide' +
+              (idx === 0 ? " is-active" : "") +
+              '" aria-hidden="' +
+              (idx === 0 ? "false" : "true") +
+              '">' +
+              '<img class="slideshow__img" src="' +
+              slide.image +
+              '" alt="' +
+              slide.title +
+              " — " +
+              slide.location +
+              '" />' +
+              '<div class="slideshow__overlay">' +
+              '<span class="slideshow__badge">Completed</span>' +
+              '<h3 class="slideshow__title">' +
+              slide.title +
+              "</h3>" +
+              '<p class="slideshow__meta">' +
+              slide.location +
+              "</p>" +
+              '<p class="slideshow__desc">' +
+              slide.description +
+              "</p>" +
+              "</div>" +
+              "</div>"
+            );
+          }).join("");
+
+          doneDots.innerHTML = PROJECTS_DONE_SLIDES.map(function (_, idx) {
+            return (
+              '<button class="slideshow__dot' +
+              (idx === 0 ? " is-active" : "") +
+              '" type="button" role="tab" aria-selected="' +
+              (idx === 0 ? "true" : "false") +
+              '" aria-label="Slide ' +
+              (idx + 1) +
+              '" data-slide-dot="' +
+              idx +
+              '"></button>'
+            );
+          }).join("");
+        }
+
+        function goToDoneSlide(idx) {
+          const total = PROJECTS_DONE_SLIDES.length;
+          doneIndex = ((idx % total) + total) % total;
+          const slides = doneTrack.querySelectorAll(".slideshow__slide");
+          const dots = doneDots.querySelectorAll(".slideshow__dot");
+
+          slides.forEach(function (el, i) {
+            const active = i === doneIndex;
+            el.classList.toggle("is-active", active);
+            el.setAttribute("aria-hidden", active ? "false" : "true");
+          });
+
+          dots.forEach(function (el, i) {
+            const active = i === doneIndex;
+            el.classList.toggle("is-active", active);
+            el.setAttribute("aria-selected", active ? "true" : "false");
+          });
+        }
+
+        function startDoneTimer() {
+          stopDoneTimer();
+          doneTimer = window.setInterval(function () {
+            if (currentRoute === "home" && !document.hidden) {
+              goToDoneSlide(doneIndex + 1);
+            }
+          }, 4000);
+        }
+
+        function stopDoneTimer() {
+          if (doneTimer) {
+            window.clearInterval(doneTimer);
+            doneTimer = null;
+          }
+        }
+
+        donePrev.addEventListener("click", function () {
+          goToDoneSlide(doneIndex - 1);
+          startDoneTimer();
+        });
+
+        doneNext.addEventListener("click", function () {
+          goToDoneSlide(doneIndex + 1);
+          startDoneTimer();
+        });
+
+        doneDots.addEventListener("click", function (e) {
+          const dot = e.target.closest("[data-slide-dot]");
+          if (!dot) return;
+          goToDoneSlide(Number(dot.getAttribute("data-slide-dot")));
+          startDoneTimer();
+        });
+
+        doneSlideshow.addEventListener("mouseenter", stopDoneTimer);
+        doneSlideshow.addEventListener("mouseleave", startDoneTimer);
+
+        let swipeStartX = 0;
+        let swiping = false;
+        doneSlideshow.addEventListener("pointerdown", function (e) {
+          if (e.target.closest("button")) return;
+          swipeStartX = e.clientX;
+          swiping = true;
+          stopDoneTimer();
+        });
+        doneSlideshow.addEventListener("pointerup", function (e) {
+          if (!swiping) return;
+          swiping = false;
+          const dx = e.clientX - swipeStartX;
+          if (Math.abs(dx) > 40) {
+            goToDoneSlide(dx < 0 ? doneIndex + 1 : doneIndex - 1);
+          }
+          startDoneTimer();
+        });
+        doneSlideshow.addEventListener("pointercancel", function () {
+          swiping = false;
+          startDoneTimer();
+        });
+
+        renderDoneSlideshow();
+        startDoneTimer();
+
+        /* ==================== PROJECTS TABS ==================== */
+        const projectsGrid = document.getElementById("projectsGrid");
+        const projectTabBtns = document.querySelectorAll("[data-project-tab]");
+
+        function renderProjects(tab) {
+          const items = PROJECTS_DATA[tab] || PROJECTS_DATA.completed;
+          projectsGrid.innerHTML = items
+            .map(function (item) {
+              const badgeCls =
+                item.status === "Completed" ? "status-badge--done" : "status-badge--upcoming";
+              return (
+                '<article class="card project-card">' +
+                '<div class="project-card__media">' +
+                '<img src="' +
+                item.image +
+                '" alt="' +
+                item.title +
+                '" loading="lazy" />' +
+                "</div>" +
+                '<div class="project-card__content">' +
+                '<div class="project-card__top">' +
+                '<span class="project-card__meta">' +
+                item.location +
+                " · " +
+                item.date +
+                "</span>" +
+                '<span class="status-badge ' +
+                badgeCls +
+                '">' +
+                item.status +
+                "</span>" +
+                "</div>" +
+                '<h2 class="card__title">' +
+                item.title +
+                "</h2>" +
+                '<p class="card__body">' +
+                item.description +
+                "</p>" +
+                "</div>" +
+                "</article>"
+              );
+            })
+            .join("");
+        }
+
+        projectTabBtns.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            const tab = btn.getAttribute("data-project-tab");
+            projectTabBtns.forEach(function (b) {
+              const active = b === btn;
+              b.classList.toggle("is-active", active);
+              b.setAttribute("aria-selected", active ? "true" : "false");
+            });
+            renderProjects(tab);
+          });
+        });
+
+        renderProjects("completed");
+
+        /* ==================== GALLERY & LIGHTBOX ==================== */
+        const galleryGrid = document.getElementById("galleryGrid");
+        const galleryFilterBtns = document.querySelectorAll("[data-gallery-filter]");
+        const lightbox = document.getElementById("lightbox");
+        const lightboxImg = document.getElementById("lightboxImg");
+        const lightboxCaption = document.getElementById("lightboxCaption");
+        const lightboxClose = document.getElementById("lightboxClose");
+        const lightboxPrev = document.getElementById("lightboxPrev");
+        const lightboxNext = document.getElementById("lightboxNext");
+
+        let filteredGallery = GALLERY_DATA.slice();
+        let lightboxIndex = 0;
+
+        function renderGallery(category) {
+          filteredGallery =
+            category === "All"
+              ? GALLERY_DATA.slice()
+              : GALLERY_DATA.filter(function (item) {
+                  return item.category === category;
+                });
+
+          galleryGrid.innerHTML = filteredGallery
+            .map(function (item, idx) {
+              return (
+                '<button class="gallery-item" type="button" data-gallery-idx="' +
+                idx +
+                '" aria-label="Open photo: ' +
+                item.caption +
+                '">' +
+                '<img src="' +
+                item.src +
+                '" alt="' +
+                item.caption +
+                '" loading="lazy" />' +
+                '<span class="gallery-item__cap">' +
+                "<span>" +
+                item.caption +
+                "</span>" +
+                '<span class="gallery-item__cat">' +
+                item.category +
+                "</span>" +
+                "</span>" +
+                "</button>"
+              );
+            })
+            .join("");
+        }
+
+        function showLightbox(idx) {
+          if (!filteredGallery.length) return;
+          lightboxIndex = (idx + filteredGallery.length) % filteredGallery.length;
+          const item = filteredGallery[lightboxIndex];
+          lightboxImg.src = item.src;
+          lightboxImg.alt = item.caption;
+          lightboxCaption.textContent = item.caption + " (" + item.category + ")";
+          lightbox.classList.add("is-open");
+          lightbox.setAttribute("aria-hidden", "false");
+        }
+
+        function closeLightbox() {
+          lightbox.classList.remove("is-open");
+          lightbox.setAttribute("aria-hidden", "true");
+        }
+
+        galleryFilterBtns.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            const cat = btn.getAttribute("data-gallery-filter");
+            galleryFilterBtns.forEach(function (b) {
+              b.classList.toggle("is-active", b === btn);
+            });
+            renderGallery(cat);
+          });
+        });
+
+        galleryGrid.addEventListener("click", function (e) {
+          const item = e.target.closest("[data-gallery-idx]");
+          if (!item) return;
+          showLightbox(Number(item.getAttribute("data-gallery-idx")));
+        });
+
+        lightboxClose.addEventListener("click", closeLightbox);
+        lightboxPrev.addEventListener("click", function () {
+          showLightbox(lightboxIndex - 1);
+        });
+        lightboxNext.addEventListener("click", function () {
+          showLightbox(lightboxIndex + 1);
+        });
+        lightbox.addEventListener("click", function (e) {
+          if (e.target === lightbox) closeLightbox();
+        });
+        document.addEventListener("keydown", function (e) {
+          if (!lightbox.classList.contains("is-open")) return;
+          if (e.key === "Escape") closeLightbox();
+          if (e.key === "ArrowLeft") showLightbox(lightboxIndex - 1);
+          if (e.key === "ArrowRight") showLightbox(lightboxIndex + 1);
+        });
+
+        renderGallery("All");
+
+        /* ==================== DONATE PAGE ==================== */
+        const amountCards = document.querySelectorAll("[data-amount]");
+        const donAmountInput = document.getElementById("donAmount");
+        const freqButtons = document.querySelectorAll("[data-freq]");
+        const inKindToggle = document.getElementById("inKindToggle");
+        const inKindDetails = document.getElementById("inKindDetails");
+        const donateForm = document.getElementById("donateForm");
+        const donateFeedback = document.getElementById("donateFeedback");
+        const copyOpayBtn = document.getElementById("copyOpayBtn");
+        const copyStatus = document.getElementById("copyStatus");
+        let donFreq = "One-Time";
+
+        amountCards.forEach(function (card) {
+          card.addEventListener("click", function () {
+            amountCards.forEach(function (c) {
+              c.classList.toggle("is-selected", c === card);
+            });
+            donAmountInput.value = card.getAttribute("data-amount");
+          });
+        });
+
+        freqButtons.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            donFreq = btn.getAttribute("data-freq");
+            freqButtons.forEach(function (b) {
+              b.classList.toggle("is-active", b === btn);
+            });
+          });
+        });
+
+        inKindToggle.addEventListener("change", function () {
+          inKindDetails.style.display = inKindToggle.checked ? "flex" : "none";
+          donAmountInput.required = !inKindToggle.checked;
+        });
+
+        donateForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+          const name = document.getElementById("donName").value.trim();
+          const amount = donAmountInput.value;
+          const isInKind = inKindToggle.checked;
+          donateFeedback.textContent = isInKind
+            ? "Thank you, " +
+              name +
+              "! Your in-kind sanitary pad donation pledge has been recorded. Our outreach desk will contact you via WhatsApp (07016553889) to coordinate delivery."
+            : "Thank you, " +
+              name +
+              "! Your " +
+              donFreq.toLowerCase() +
+              " pledge of ₦" +
+              Number(amount).toLocaleString() +
+              " has been noted. You may complete your transfer to Opay 7016553889 and share confirmation on WhatsApp (07016553889).";
+          donateFeedback.classList.add("is-visible");
+        });
+
+        copyOpayBtn.addEventListener("click", function () {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText("7016553889").then(function () {
+              copyStatus.textContent = "Copied 7016553889";
+            });
+          } else {
+            copyStatus.textContent = "Opay: 7016553889";
+          }
+        });
+
+        /* ==================== PARTNER PAGE ==================== */
+        const partnerCards = document.querySelectorAll("[data-partner-type]");
+        const partTypeSelect = document.getElementById("partType");
+        const partnerForm = document.getElementById("partnerForm");
+        const partnerFeedback = document.getElementById("partnerFeedback");
+
+        partnerCards.forEach(function (card) {
+          card.addEventListener("click", function () {
+            const pType = card.getAttribute("data-partner-type");
+            partnerCards.forEach(function (c) {
+              c.classList.toggle("is-selected", c === card);
+            });
+            partTypeSelect.value = pType;
+          });
+        });
+
+        partTypeSelect.addEventListener("change", function () {
+          partnerCards.forEach(function (c) {
+            c.classList.toggle(
+              "is-selected",
+              c.getAttribute("data-partner-type") === partTypeSelect.value
+            );
+          });
+        });
+
+        partnerForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+          const org = document.getElementById("partOrg").value.trim();
+          const pType = partTypeSelect.value;
+          partnerFeedback.textContent =
+            "Thank you, " +
+            org +
+            ". Your " +
+            pType +
+            " partnership inquiry has been received. Our C.A.C.U.S. Foundation partnerships team will reach out shortly, or connect immediately via WhatsApp on 07016553889.";
+          partnerFeedback.classList.add("is-visible");
+          partnerForm.reset();
+        });
+
+        /* ==================== VOICE YOUR CONCERN PAGE ==================== */
+        const voiceAnon = document.getElementById("voiceAnon");
+        const voiceNameWrap = document.getElementById("voiceNameWrap");
+        const voiceContactWrap = document.getElementById("voiceContactWrap");
+        const voiceForm = document.getElementById("voiceForm");
+        const voiceFeedback = document.getElementById("voiceFeedback");
+
+        voiceAnon.addEventListener("change", function () {
+          const hide = voiceAnon.checked;
+          voiceNameWrap.style.display = hide ? "none" : "flex";
+          voiceContactWrap.style.display = hide ? "none" : "flex";
+        });
+
+        voiceForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+          const loc = document.getElementById("voiceLocation").value.trim();
+          const cat = document.getElementById("voiceCategory").value;
+          voiceFeedback.textContent =
+            "Your voice has been heard. Your submission regarding “" +
+            cat +
+            "” in " +
+            loc +
+            " has been logged confidentially for review by our outreach team. For urgent assistance, message WhatsApp 07016553889.";
+          voiceFeedback.classList.add("is-visible");
+          voiceForm.reset();
+          voiceNameWrap.style.display = "flex";
+          voiceContactWrap.style.display = "flex";
+        });
+
+        // Initial hash check
+        if (window.location.hash) {
+          navigateTo(window.location.hash.replace("#", ""), false);
+        }
+
+        /* ==================== WEBGL 1 INTERACTIVE CLOTH HERO ==================== */
+        const IMAGE_URL = "/assets/aistudio/IMG_20261207_182352_5ea095e9.jpg";
+        const hero = document.getElementById("hero");
+        const canvas = document.getElementById("cloth");
+
+        function failFallback() {
+          hero.classList.add("no-cloth");
+        }
+
+        const gl = canvas.getContext("webgl", {
+          alpha: true,
+          antialias: true,
+          premultipliedAlpha: true,
+          powerPreference: "high-performance"
+        });
+
+        if (!gl) {
+          failFallback();
+          return;
+        }
+
+        const reducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+        let reducedMotion = reducedMotionQuery.matches;
+        if (reducedMotionQuery.addEventListener) {
+          reducedMotionQuery.addEventListener("change", function (e) {
+            reducedMotion = e.matches;
+          });
+        }
+
+        const SIZE = 0.9;
+        const ASPECT = 1.12;
+        const SPREAD = 0.98;
+        const PIN_ROLL = (5.5 * Math.PI) / 180;
+        const FLUTTER = 0.35;
+        const DAMPING = 0.3;
+        const STIFFNESS = 0.6;
+        const CRUMPLE = 0.55;
+        const GRAB_RADIUS = 0.12;
+        const CARRY_RADIUS = 0.2;
+        const GRAVITY = 2.6;
+        const TILT = (-10 * Math.PI) / 180;
+        const TURN = (-12 * Math.PI) / 180;
+        const PERSPECTIVE = 0.45;
+        const MAX_SPEED = 12;
+        const STEPS = 8;
+
+        const COLS = 46;
+        const ROWS = 42;
+        const N = COLS * ROWS;
+        const CH = SIZE;
+        const CW = SIZE * ASPECT;
+
+        const cosT = Math.cos(TILT);
+        const sinT = Math.sin(TILT);
+        const cosR = Math.cos(TURN);
+        const sinR = Math.sin(TURN);
+
+        const R0x = cosR,
+          R0y = 0,
+          R0z = sinR;
+        const R1x = sinT * sinR,
+          R1y = cosT,
+          R1z = -sinT * cosR;
+        const R2x = -cosT * sinR,
+          R2y = sinT,
+          R2z = cosT * cosR;
+
+        const CAM = Math.exp(
+          Math.log(18) * (1 - PERSPECTIVE) + Math.log(1.7) * PERSPECTIVE
+        );
+
+        let heroW = hero.clientWidth || window.innerWidth;
+        let heroH = hero.clientHeight || window.innerHeight;
+        let aspectRatio = heroW / Math.max(heroH, 1);
+        let cx = 0.385;
+        let cy = 0.5;
+        let zoom = 1;
+
+        function computeView() {
+          const rect = hero.getBoundingClientRect();
+          if (rect.width < 2 || rect.height < 2) return;
+          heroW = rect.width;
+          heroH = rect.height;
+          aspectRatio = heroW / heroH;
+
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          const targetW = Math.max(1, Math.round(heroW * dpr));
+          const targetH = Math.max(1, Math.round(heroH * dpr));
+          if (canvas.width !== targetW || canvas.height !== targetH) {
+            canvas.width = targetW;
+            canvas.height = targetH;
+            resizeShadowFBO();
+          }
+
+          if (heroW >= 1100 && aspectRatio >= 1.25) {
+            cx = 0.385;
+            cy = 0.5;
+            zoom = Math.min(1, (0.56 * aspectRatio) / (CW * 1.12));
+          } else {
+            cx = 0.5;
+            cy = aspectRatio < 0.75 ? 0.35 : 0.37;
+            zoom = Math.min(
+              1,
+              (0.88 * aspectRatio) / (CW * 1.12),
+              (aspectRatio < 0.75 ? 0.48 : 0.52) / CH
+            );
+          }
+        }
+
+        const pos = new Float32Array(N * 3);
+        const prev = new Float32Array(N * 3);
+        const normals = new Float32Array(N * 3);
+        const uvs = new Float32Array(N * 2);
+        const flatPos = new Float32Array(N * 2);
+        const restPos = new Float32Array(N * 3);
+        const pointU = new Float32Array(N);
+        const pointV = new Float32Array(N);
+        const pinned = new Uint8Array(N);
+        const tetherL = new Float32Array(N);
+        const tetherR = new Float32Array(N);
+        const carryW = new Float32Array(N);
+
+        function ridge(x) {
+          const s = Math.sin(x);
+          return Math.sqrt(s * s + 0.03) - 0.64;
+        }
+
+        function crease(u, v) {
+          return (
+            CRUMPLE *
+            0.045 *
+            CH *
+            (ridge(2.7 * u + 2.9 * v + 0.7) +
+              0.8 * ridge(-2.6 * u + 3.3 * v + 2.1) +
+              0.5 * Math.sin(4.9 * u - 1.4 * v + 2.2) +
+              0.55 * ridge(1.1 * u + 6.4 * v + 1.3) +
+              0.4 * ridge(8.3 * u + 3.9 * v + 0.2) +
+              0.3 * ridge(-5.7 * u + 9.1 * v + 1.6))
+          );
+        }
+
+        const half = 0.5 * CW * SPREAD;
+        const topY = 0.5 * CH;
+        const cosRoll = Math.cos(PIN_ROLL);
+        const sinRoll = Math.sin(PIN_ROLL);
+
+        const pinLx = -half * cosRoll;
+        const pinLy = topY + half * sinRoll;
+        const pinLz = 0;
+
+        const pinRx = half * cosRoll;
+        const pinRy = topY - half * sinRoll;
+        const pinRz = 0;
+
+        const pinLIdx = (ROWS - 1) * COLS + 0;
+        const pinRIdx = (ROWS - 1) * COLS + (COLS - 1);
+        pinned[pinLIdx] = 1;
+        pinned[pinRIdx] = 1;
+
+        for (let r = 0; r < ROWS; r++) {
+          const v = r / (ROWS - 1);
+          const texV = 1 - v;
+          for (let c = 0; c < COLS; c++) {
+            const u = c / (COLS - 1);
+            const i = r * COLS + c;
+            const i2 = i * 2;
+            const i3 = i * 3;
+
+            pointU[i] = u;
+            pointV[i] = v;
+            uvs[i2] = u;
+            uvs[i2 + 1] = texV;
+
+            const fx = (u - 0.5) * CW;
+            const fy = (v - 0.5) * CH;
+            const fz = crease(u, v);
+
+            flatPos[i2] = fx;
+            flatPos[i2 + 1] = fy;
+
+            restPos[i3] = fx;
+            restPos[i3 + 1] = fy;
+            restPos[i3 + 2] = fz;
+
+            tetherL[i] = 1.02 * Math.hypot(fx - -0.5 * CW, fy - 0.5 * CH);
+            tetherR[i] = 1.02 * Math.hypot(fx - 0.5 * CW, fy - 0.5 * CH);
+
+            const sx = fx * (SPREAD + (1 - SPREAD) * (1 - v) * (1 - v));
+            const sy = fy;
+            const dx = sx;
+            const dy = sy - topY;
+            const rx = dx * cosRoll + dy * sinRoll;
+            const ry = topY - dx * sinRoll + dy * cosRoll;
+
+            pos[i3] = rx;
+            pos[i3 + 1] = ry;
+            pos[i3 + 2] = fz;
+            prev[i3] = rx;
+            prev[i3 + 1] = ry;
+            prev[i3 + 2] = fz;
+          }
+        }
+
+        pos[pinLIdx * 3] = pinLx;
+        pos[pinLIdx * 3 + 1] = pinLy;
+        pos[pinLIdx * 3 + 2] = pinLz;
+        prev[pinLIdx * 3] = pinLx;
+        prev[pinLIdx * 3 + 1] = pinLy;
+        prev[pinLIdx * 3 + 2] = pinLz;
+
+        pos[pinRIdx * 3] = pinRx;
+        pos[pinRIdx * 3 + 1] = pinRy;
+        pos[pinRIdx * 3 + 2] = pinRz;
+        prev[pinRIdx * 3] = pinRx;
+        prev[pinRIdx * 3 + 1] = pinRy;
+        prev[pinRIdx * 3 + 2] = pinRz;
+
+        const bend = 0.02 + (STIFFNESS - 0.02) * STIFFNESS;
+        const linkListA = [];
+        const linkListB = [];
+        const linkListRest = [];
+        const linkListStiff = [];
+
+        function addLink(a, b, stiff) {
+          const a3 = a * 3;
+          const b3 = b * 3;
+          const rest = Math.hypot(
+            restPos[b3] - restPos[a3],
+            restPos[b3 + 1] - restPos[a3 + 1],
+            restPos[b3 + 2] - restPos[a3 + 2]
+          );
+          linkListA.push(a);
+          linkListB.push(b);
+          linkListRest.push(rest);
+          linkListStiff.push(stiff);
+        }
+
+        for (let r = 0; r < ROWS; r++) {
+          for (let c = 0; c < COLS; c++) {
+            const a = r * COLS + c;
+            if (c + 1 < COLS) addLink(a, a + 1, 1);
+            if (r + 1 < ROWS) addLink(a, a + COLS, 1);
+            if (c + 1 < COLS && r + 1 < ROWS) {
+              addLink(a, a + COLS + 1, 0.5);
+              addLink(a + 1, a + COLS, 0.5);
+            }
+            if (c + 2 < COLS) addLink(a, a + 2, bend);
+            if (r + 2 < ROWS) addLink(a, a + COLS * 2, bend);
+            if (c + 5 < COLS) addLink(a, a + 5, bend * 0.5);
+            if (r + 5 < ROWS) addLink(a, a + COLS * 5, bend * 0.5);
+          }
+        }
+
+        const linkCount = linkListA.length;
+        const linkA = new Uint16Array(linkListA);
+        const linkB = new Uint16Array(linkListB);
+        const linkRest = new Float32Array(linkListRest);
+        const linkStiff = new Float32Array(linkListStiff);
+
+        const triCount = (COLS - 1) * (ROWS - 1) * 2;
+        const indices = new Uint16Array(triCount * 3);
+        let ptr = 0;
+        for (let r = 0; r < ROWS - 1; r++) {
+          for (let c = 0; c < COLS - 1; c++) {
+            const a = r * COLS + c;
+            const b = a + 1;
+            const d = a + COLS;
+            const e = d + 1;
+            indices[ptr++] = a;
+            indices[ptr++] = b;
+            indices[ptr++] = e;
+            indices[ptr++] = a;
+            indices[ptr++] = e;
+            indices[ptr++] = d;
+          }
+        }
+
+        let heldIdx = -1;
+        let grabDepth = 0;
+        let grabOffX = 0;
+        let grabOffY = 0;
+        let pointerScreenX = 0;
+        let pointerScreenY = 0;
+        let activePointerId = null;
+
+        function clientToScreen(clientX, clientY) {
+          const rect = canvas.getBoundingClientRect();
+          const x = (((clientX - rect.left) / rect.width) - cx) * (aspectRatio / zoom);
+          const y = (cy - (clientY - rect.top) / rect.height) / zoom;
+          return { x, y };
+        }
+
+        function pickPoint(clientX, clientY) {
+          const pt = clientToScreen(clientX, clientY);
+          const maxDist = GRAB_RADIUS / zoom;
+          let bestIdx = -1;
+          let bestScore = Infinity;
+
+          for (let i = 0; i < N; i++) {
+            if (pinned[i]) continue;
+            const i3 = i * 3;
+            const px = pos[i3];
+            const py = pos[i3 + 1];
+            const pz = pos[i3 + 2];
+
+            const qx = R0x * px + R0y * py + R0z * pz;
+            const qy = R1x * px + R1y * py + R1z * pz;
+            const qz = R2x * px + R2y * py + R2z * pz;
+
+            const sc = CAM / Math.max(CAM - qz, 0.001);
+            const sx = qx * sc;
+            const sy = qy * sc;
+
+            const dist = Math.hypot(sx - pt.x, sy - pt.y);
+            if (dist <= maxDist) {
+              const score = dist - 0.08 * qz;
+              if (score < bestScore) {
+                bestScore = score;
+                bestIdx = i;
+              }
+            }
+          }
+          return bestIdx;
+        }
+
+        function beginGrab(idx, clientX, clientY) {
+          heldIdx = idx;
+          const pt = clientToScreen(clientX, clientY);
+          pointerScreenX = pt.x;
+          pointerScreenY = pt.y;
+
+          const i3 = idx * 3;
+          const px = pos[i3];
+          const py = pos[i3 + 1];
+          const pz = pos[i3 + 2];
+
+          const qx = R0x * px + R0y * py + R0z * pz;
+          const qy = R1x * px + R1y * py + R1z * pz;
+          const qz = R2x * px + R2y * py + R2z * pz;
+
+          const sc = CAM / Math.max(CAM - qz, 0.001);
+          grabDepth = qz;
+          grabOffX = qx * sc - pt.x;
+          grabOffY = qy * sc - pt.y;
+
+          const gx = flatPos[idx * 2];
+          const gy = flatPos[idx * 2 + 1];
+          const radius = CARRY_RADIUS * CH;
+
+          for (let i = 0; i < N; i++) {
+            if (pinned[i]) {
+              carryW[i] = 0;
+              continue;
+            }
+            if (i === idx) {
+              carryW[i] = 1;
+              continue;
+            }
+            const d = Math.hypot(flatPos[i * 2] - gx, flatPos[i * 2 + 1] - gy) / radius;
+            if (d < 1) {
+              const t = 1 - d * d;
+              carryW[i] = t * t;
+            } else {
+              carryW[i] = 0;
+            }
+          }
+
+          canvas.classList.remove("is-over");
+          canvas.classList.add("is-held");
+        }
+
+        function releaseGrab() {
+          if (heldIdx < 0) return;
+          heldIdx = -1;
+          activePointerId = null;
+          canvas.classList.remove("is-held");
+        }
+
+        function clampTether(x, y, z, px, py, pz, maxD) {
+          const dx = x - px;
+          const dy = y - py;
+          const dz = z - pz;
+          const d = Math.hypot(dx, dy, dz);
+          if (d > maxD && d > 1e-8) {
+            const s = maxD / d;
+            return [px + dx * s, py + dy * s, pz + dz * s];
+          }
+          return [x, y, z];
+        }
+
+        let simTime = 0;
+        let sweepDir = 0;
+
+        function substep(h, dampingOverride) {
+          simTime += h;
+          const dampVal = dampingOverride !== undefined ? dampingOverride : DAMPING;
+          const damp = Math.exp(-(0.15 + 5.85 * dampVal) * h);
+          const gust = 0.6 + 0.4 * Math.sin(0.37 * simTime) * Math.sin(0.23 * simTime + 1.0);
+          const wind = reducedMotion ? 0 : FLUTTER * 2.4 * gust * (GRAVITY / 2.6);
+          const h2 = h * h;
+          const maxDisp = MAX_SPEED * h;
+
+          if (heldIdx >= 0) {
+            const sc = CAM / Math.max(CAM - grabDepth, 0.001);
+            const qx = (pointerScreenX + grabOffX) / sc;
+            const qy = (pointerScreenY + grabOffY) / sc;
+            const qz = grabDepth;
+
+            let tx = R0x * qx + R1x * qy + R2x * qz;
+            let ty = R0y * qx + R1y * qy + R2y * qz;
+            let tz = R0z * qx + R1z * qy + R2z * qz;
+
+            const c1 = clampTether(tx, ty, tz, pinLx, pinLy, pinLz, tetherL[heldIdx]);
+            const c2 = clampTether(c1[0], c1[1], c1[2], pinRx, pinRy, pinRz, tetherR[heldIdx]);
+            tx = c2[0];
+            ty = c2[1];
+            tz = c2[2];
+
+            const g3 = heldIdx * 3;
+            const dx = tx - pos[g3];
+            const dy = ty - pos[g3 + 1];
+            const dz = tz - pos[g3 + 2];
+
+            for (let i = 0; i < N; i++) {
+              const w = carryW[i];
+              if (w <= 0) continue;
+              const i3 = i * 3;
+              if (w >= 0.98) {
+                pos[i3] += dx;
+                pos[i3 + 1] += dy;
+                pos[i3 + 2] += dz;
+                prev[i3] = pos[i3];
+                prev[i3 + 1] = pos[i3 + 1];
+                prev[i3 + 2] = pos[i3 + 2];
+              } else {
+                const wx = w * dx;
+                const wy = w * dy;
+                const wz = w * dz;
+                pos[i3] += wx;
+                pos[i3 + 1] += wy;
+                pos[i3 + 2] += wz;
+                prev[i3] += wx;
+                prev[i3 + 1] += wy;
+                prev[i3 + 2] += wz;
+              }
+            }
+          }
+
+          const sin05T = Math.sin(0.5 * simTime);
+          for (let i = 0; i < N; i++) {
+            if (pinned[i]) continue;
+            if (heldIdx >= 0 && carryW[i] >= 0.98) continue;
+
+            const i3 = i * 3;
+            const u = pointU[i];
+            const v = pointV[i];
+
+            const s1 = Math.sin(9.1 * u - 3.7 * v + 3.1 * simTime);
+            const s2 = Math.sin(6.3 * u + 7.9 * v - 2.3 * simTime + 1.3);
+            const s3 =
+              Math.sin(2.9 * u + 1.7 * simTime + 0.8 * sin05T) *
+              Math.cos(2.3 * v - 0.9 * simTime);
+
+            const ax = wind * 0.25 * Math.sin(3.3 * v + 1.1 * simTime + u);
+            const ay = wind * 0.1 * s2 - GRAVITY;
+            const az = wind * (0.45 * s1 + 0.35 * s2 + 0.3 * s3);
+
+            const px = pos[i3];
+            const py = pos[i3 + 1];
+            const pz = pos[i3 + 2];
+
+            let vx = (px - prev[i3]) * damp + ax * h2;
+            let vy = (py - prev[i3 + 1]) * damp + ay * h2;
+            let vz = (pz - prev[i3 + 2]) * damp + az * h2;
+
+            const spd = Math.hypot(vx, vy, vz);
+            if (spd > maxDisp && spd > 1e-8) {
+              const cap = maxDisp / spd;
+              vx *= cap;
+              vy *= cap;
+              vz *= cap;
+            }
+
+            prev[i3] = px;
+            prev[i3 + 1] = py;
+            prev[i3 + 2] = pz;
+
+            pos[i3] = px + vx;
+            pos[i3 + 1] = py + vy;
+            pos[i3 + 2] = pz + vz;
+          }
+
+          const start = sweepDir === 0 ? 0 : linkCount - 1;
+          const end = sweepDir === 0 ? linkCount : -1;
+          const step = sweepDir === 0 ? 1 : -1;
+          sweepDir ^= 1;
+
+          for (let k = start; k !== end; k += step) {
+            const a = linkA[k];
+            const b = linkB[k];
+
+            const aFixed = pinned[a] || (heldIdx >= 0 && carryW[a] >= 0.98);
+            const bFixed = pinned[b] || (heldIdx >= 0 && carryW[b] >= 0.98);
+            if (aFixed && bFixed) continue;
+
+            const wA = aFixed ? 0 : 1;
+            const wB = bFixed ? 0 : 1;
+            const wSum = wA + wB;
+
+            const a3 = a * 3;
+            const b3 = b * 3;
+
+            const dx = pos[b3] - pos[a3];
+            const dy = pos[b3 + 1] - pos[a3 + 1];
+            const dz = pos[b3 + 2] - pos[a3 + 2];
+            const dist = Math.hypot(dx, dy, dz);
+            if (dist < 1e-7) continue;
+
+            const diff = ((dist - linkRest[k]) / dist) * (linkStiff[k] / wSum);
+            if (wA > 0) {
+              pos[a3] += dx * diff;
+              pos[a3 + 1] += dy * diff;
+              pos[a3 + 2] += dz * diff;
+            }
+            if (wB > 0) {
+              pos[b3] -= dx * diff;
+              pos[b3 + 1] -= dy * diff;
+              pos[b3 + 2] -= dz * diff;
+            }
+          }
+
+          for (let i = 0; i < N; i++) {
+            if (pinned[i]) continue;
+            if (heldIdx >= 0 && carryW[i] >= 0.98) continue;
+
+            const i3 = i * 3;
+            let x = pos[i3];
+            let y = pos[i3 + 1];
+            let z = pos[i3 + 2];
+
+            let dx = x - pinLx;
+            let dy = y - pinLy;
+            let dz = z - pinLz;
+            let d = Math.hypot(dx, dy, dz);
+            const maxL = tetherL[i];
+            if (d > maxL && d > 1e-8) {
+              const s = maxL / d;
+              x = pinLx + dx * s;
+              y = pinLy + dy * s;
+              z = pinLz + dz * s;
+            }
+
+            dx = x - pinRx;
+            dy = y - pinRy;
+            dz = z - pinRz;
+            d = Math.hypot(dx, dy, dz);
+            const maxR = tetherR[i];
+            if (d > maxR && d > 1e-8) {
+              const s = maxR / d;
+              x = pinRx + dx * s;
+              y = pinRy + dy * s;
+              z = pinRz + dz * s;
+            }
+
+            pos[i3] = x;
+            pos[i3 + 1] = y;
+            pos[i3 + 2] = z;
+          }
+        }
+
+        for (let s = 0; s < 360; s++) {
+          substep(1 / 240, 1.0);
+        }
+
+        function computeNormals() {
+          for (let r = 0; r < ROWS; r++) {
+            const rDown = r > 0 ? r - 1 : 0;
+            const rUp = r < ROWS - 1 ? r + 1 : ROWS - 1;
+            for (let c = 0; c < COLS; c++) {
+              const cLeft = c > 0 ? c - 1 : 0;
+              const cRight = c < COLS - 1 ? c + 1 : COLS - 1;
+
+              const iL = (r * COLS + cLeft) * 3;
+              const iR = (r * COLS + cRight) * 3;
+              const iD = (rDown * COLS + c) * 3;
+              const iU = (rUp * COLS + c) * 3;
+
+              const ux = pos[iR] - pos[iL];
+              const uy = pos[iR + 1] - pos[iL + 1];
+              const uz = pos[iR + 2] - pos[iL + 2];
+
+              const vx = pos[iU] - pos[iD];
+              const vy = pos[iU + 1] - pos[iD + 1];
+              const vz = pos[iU + 2] - pos[iD + 2];
+
+              const nx = uy * vz - uz * vy;
+              const ny = uz * vx - ux * vz;
+              const nz = ux * vy - uy * vx;
+
+              const len = Math.hypot(nx, ny, nz) || 1;
+              const i3 = (r * COLS + c) * 3;
+              normals[i3] = nx / len;
+              normals[i3 + 1] = ny / len;
+              normals[i3 + 2] = nz / len;
+            }
+          }
+        }
+
+        function compileShader(type, source) {
+          const sh = gl.createShader(type);
+          if (!sh) return null;
+          gl.shaderSource(sh, source);
+          gl.compileShader(sh);
+          if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) {
+            gl.deleteShader(sh);
+            return null;
+          }
+          return sh;
+        }
+
+        function createProgram(vsSrc, fsSrc) {
+          const vs = compileShader(gl.VERTEX_SHADER, vsSrc);
+          const fs = compileShader(gl.FRAGMENT_SHADER, fsSrc);
+          if (!vs || !fs) return null;
+          const prog = gl.createProgram();
+          if (!prog) return null;
+          gl.attachShader(prog, vs);
+          gl.attachShader(prog, fs);
+          gl.linkProgram(prog);
+          gl.deleteShader(vs);
+          gl.deleteShader(fs);
+          if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) {
+            gl.deleteProgram(prog);
+            return null;
+          }
+          return prog;
+        }
+
+        const CLOTH_VS = `
+          attribute vec3 aPos;
+          attribute vec3 aNorm;
+          attribute vec2 aUv;
+
+          uniform vec3 uR0;
+          uniform vec3 uR1;
+          uniform vec3 uR2;
+          uniform float uCam;
+          uniform float uZoom;
+          uniform float uAspect;
+          uniform vec2 uCenter;
+
+          varying vec3 vViewPos;
+          varying vec3 vViewNorm;
+          varying vec2 vUv;
+
+          void main() {
+            vec3 q = vec3(dot(uR0, aPos), dot(uR1, aPos), dot(uR2, aPos));
+            vec3 vn = vec3(dot(uR0, aNorm), dot(uR1, aNorm), dot(uR2, aNorm));
+            float sc = uCam / max(uCam - q.z, 0.001);
+            vec2 screen = q.xy * sc * uZoom;
+            gl_Position = vec4(
+              2.0 * (uCenter.x + screen.x / uAspect) - 1.0,
+              1.0 - 2.0 * (uCenter.y - screen.y),
+              -q.z * 0.5,
+              1.0
+            );
+            vViewPos = q;
+            vViewNorm = vn;
+            vUv = aUv;
+          }
+        `;
+
+        const CLOTH_FS = `
+          precision highp float;
+
+          uniform sampler2D uTex;
+          uniform float uHasTex;
+          uniform float uCam;
+
+          varying vec3 vViewPos;
+          varying vec3 vViewNorm;
+          varying vec2 vUv;
+
+          float boxLight(vec3 dir, vec3 centre, vec2 halfSize, float soft) {
+            vec3 right = normalize(cross(vec3(0.0, 1.0, 0.0), centre));
+            vec3 up = cross(centre, right);
+            float dx = abs(dot(dir, right));
+            float dy = abs(dot(dir, up));
+            float bx = smoothstep(-0.5, 0.5, (halfSize.x - dx) / soft);
+            float by = smoothstep(-0.5, 0.5, (halfSize.y - dy) / soft);
+            float front = smoothstep(-0.15, 0.2, dot(dir, centre));
+            return bx * by * front;
+          }
+
+          vec3 rainbow(float p) {
+            vec3 c = vec3(0.74, 0.58, 0.96) + vec3(0.26, 0.24, 0.10) * cos(6.2831853 * (p + vec3(0.0, 0.28, 0.62)));
+            return clamp(c, 0.0, 1.0);
+          }
+
+          void main() {
+            vec3 n = normalize(vViewNorm);
+            bool back = n.z < 0.0;
+            if (back) {
+              n = -n;
+            }
+
+            vec3 V = normalize(vec3(0.0, 0.0, uCam) - vViewPos);
+            vec3 Rf = reflect(-V, n);
+            vec3 KEY = normalize(vec3(-0.42, 0.45, 0.79));
+
+            float nv = clamp(dot(n, V), 0.0, 1.0);
+            float nl = max(dot(n, KEY), 0.0);
+
+            vec3 rawPrint = uHasTex > 0.5
+              ? pow(texture2D(uTex, vUv).rgb, vec3(2.2))
+              : vec3(0.10, 0.02, 0.32);
+
+            float inkAmt = clamp(max(rawPrint.r, max(rawPrint.g, rawPrint.b)) * 1.8, 0.0, 1.0);
+            vec3 print = mix(vec3(0.09, 0.02, 0.28), rawPrint, inkAmt);
+
+            float shade = 0.46 + 0.68 * nl + 0.08 * n.y;
+            float key = pow(max(dot(Rf, KEY), 0.0), 26.0);
+
+            float strip = boxLight(Rf, normalize(vec3(0.08, 0.93, 0.36)), vec2(1.1, 0.07), 0.22);
+            float side = boxLight(Rf, normalize(vec3(0.86, 0.12, 0.50)), vec2(0.06, 0.85), 0.20);
+            float fill = boxLight(Rf, KEY, vec2(0.42, 0.30), 0.35);
+
+            float phase = 3.0 * (
+              0.85 * dot(n.xy, vec2(0.6, 0.8)) +
+              0.75 * (1.0 - nv) +
+              0.3 * dot(Rf.xy, vec2(-0.8, 0.6))
+            ) + 0.4 * sin(5.0 * vUv.x + 7.0 * vUv.y);
+
+            vec3 holo = mix(vec3(1.0), pow(rainbow(phase), vec3(2.2)), 0.8);
+            float lum = dot(print, vec3(0.2126, 0.7152, 0.0722));
+            float gloss = mix(1.0, 0.45, smoothstep(0.55, 0.9, lum));
+
+            vec3 spec = holo * gloss * mix(vec3(1.0), print * 2.4 + 0.08, 0.65) *
+              (0.34 * key + 0.11 * strip + 0.07 * side + 0.02 * fill);
+
+            vec3 colour = print * shade + spec + holo * print * 0.6 * pow(1.0 - nv, 3.0);
+
+            if (back) {
+              vec3 foil = vec3(0.30, 0.22, 0.52) * (0.35 + 0.9 * nl) + spec * 1.3;
+              colour = mix(foil, print * shade, 0.38);
+            }
+
+            colour = min(colour, vec3(0.8)) + 0.2 * (1.0 - exp(-max(colour - 0.8, 0.0) / 0.2));
+            gl_FragColor = vec4(pow(max(colour, 0.0), vec3(1.0 / 2.2)), 1.0);
+          }
+        `;
+
+        const MASK_VS = `
+          attribute vec3 aPos;
+
+          uniform vec3 uR0;
+          uniform vec3 uR1;
+          uniform vec3 uR2;
+          uniform float uCam;
+          uniform float uZoom;
+          uniform float uAspect;
+          uniform vec2 uCenter;
+
+          void main() {
+            vec3 q = vec3(dot(uR0, aPos), dot(uR1, aPos), dot(uR2, aPos));
+            float sc = uCam / max(uCam - q.z, 0.001);
+            vec2 screen = q.xy * sc * uZoom;
+            gl_Position = vec4(
+              2.0 * (uCenter.x + screen.x / uAspect) - 1.0,
+              1.0 - 2.0 * (uCenter.y - screen.y),
+              0.0,
+              1.0
+            );
+          }
+        `;
+
+        const MASK_FS = `
+          precision mediump float;
+          void main() {
+            gl_FragColor = vec4(1.0, 1.0, 1.0, 1.0);
+          }
+        `;
+
+        const BLUR_VS = `
+          attribute vec2 aQuad;
+          varying vec2 vUv;
+          void main() {
+            vUv = aQuad * 0.5 + 0.5;
+            gl_Position = vec4(aQuad, 0.0, 1.0);
+          }
+        `;
+
+        const BLUR_FS = `
+          precision highp float;
+
+          uniform sampler2D uMask;
+          uniform vec2 uStep;
+          uniform vec2 uShift;
+
+          varying vec2 vUv;
+
+          void main() {
+            vec2 base = vUv - uShift;
+            float sum = 0.0;
+            float wSum = 0.0;
+
+            for (int iy = -3; iy <= 3; iy++) {
+              for (int ix = -3; ix <= 3; ix++) {
+                float d2 = float(ix * ix + iy * iy);
+                float w = exp(-d2 / 6.0);
+                vec2 uv = base + vec2(float(ix), float(iy)) * uStep;
+                float s = texture2D(uMask, uv).r;
+                sum += s * w;
+                wSum += w;
+              }
+            }
+
+            float alpha = (sum / wSum) * 0.30;
+            gl_FragColor = vec4(vec3(0.07, 0.07, 0.16) * alpha, alpha);
+          }
+        `;
+
+        const clothProg = createProgram(CLOTH_VS, CLOTH_FS);
+        const maskProg = createProgram(MASK_VS, MASK_FS);
+        const blurProg = createProgram(BLUR_VS, BLUR_FS);
+
+        if (!clothProg || !maskProg || !blurProg) {
+          failFallback();
+          return;
+        }
+
+        const posBuf = gl.createBuffer();
+        const normBuf = gl.createBuffer();
+        const uvBuf = gl.createBuffer();
+        const idxBuf = gl.createBuffer();
+        const quadBuf = gl.createBuffer();
+
+        gl.bindBuffer(gl.ARRAY_BUFFER, uvBuf);
+        gl.bufferData(gl.ARRAY_BUFFER, uvs, gl.STATIC_DRAW);
+
+        gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, idxBuf);
+        gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, indices, gl.STATIC_DRAW);
+
+        gl.bindBuffer(gl.ARRAY_BUFFER, quadBuf);
+        gl.bufferData(
+          gl.ARRAY_BUFFER,
+          new Float32Array([-1, -1, 3, -1, -1, 3]),
+          gl.STATIC_DRAW
+        );
+
+        let shadowW = 1;
+        let shadowH = 1;
+        const shadowFBO = gl.createFramebuffer();
+        const shadowTex = gl.createTexture();
+        gl.bindTexture(gl.TEXTURE_2D, shadowTex);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+
+        function resizeShadowFBO() {
+          shadowW = Math.max(1, Math.round(canvas.width / 8));
+          shadowH = Math.max(1, Math.round(canvas.height / 8));
+          gl.bindTexture(gl.TEXTURE_2D, shadowTex);
+          gl.texImage2D(
+            gl.TEXTURE_2D,
+            0,
+            gl.RGBA,
+            shadowW,
+            shadowH,
+            0,
+            gl.RGBA,
+            gl.UNSIGNED_BYTE,
+            null
+          );
+          gl.bindFramebuffer(gl.FRAMEBUFFER, shadowFBO);
+          gl.framebufferTexture2D(
+            gl.FRAMEBUFFER,
+            gl.COLOR_ATTACHMENT0,
+            gl.TEXTURE_2D,
+            shadowTex,
+            0
+          );
+          gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+        }
+
+        let hasTex = 0;
+        const clothTex = gl.createTexture();
+        gl.bindTexture(gl.TEXTURE_2D, clothTex);
+        gl.texImage2D(
+          gl.TEXTURE_2D,
+          0,
+          gl.RGBA,
+          1,
+          1,
+          0,
+          gl.RGBA,
+          gl.UNSIGNED_BYTE,
+          new Uint8Array([26, 5, 82, 255])
+        );
+
+        const clothLoc = {
+          aPos: gl.getAttribLocation(clothProg, "aPos"),
+          aNorm: gl.getAttribLocation(clothProg, "aNorm"),
+          aUv: gl.getAttribLocation(clothProg, "aUv"),
+          uR0: gl.getUniformLocation(clothProg, "uR0"),
+          uR1: gl.getUniformLocation(clothProg, "uR1"),
+          uR2: gl.getUniformLocation(clothProg, "uR2"),
+          uCam: gl.getUniformLocation(clothProg, "uCam"),
+          uZoom: gl.getUniformLocation(clothProg, "uZoom"),
+          uAspect: gl.getUniformLocation(clothProg, "uAspect"),
+          uCenter: gl.getUniformLocation(clothProg, "uCenter"),
+          uTex: gl.getUniformLocation(clothProg, "uTex"),
+          uHasTex: gl.getUniformLocation(clothProg, "uHasTex")
+        };
+
+        const maskLoc = {
+          aPos: gl.getAttribLocation(maskProg, "aPos"),
+          uR0: gl.getUniformLocation(maskProg, "uR0"),
+          uR1: gl.getUniformLocation(maskProg, "uR1"),
+          uR2: gl.getUniformLocation(maskProg, "uR2"),
+          uCam: gl.getUniformLocation(maskProg, "uCam"),
+          uZoom: gl.getUniformLocation(maskProg, "uZoom"),
+          uAspect: gl.getUniformLocation(maskProg, "uAspect"),
+          uCenter: gl.getUniformLocation(maskProg, "uCenter")
+        };
+
+        const blurLoc = {
+          aQuad: gl.getAttribLocation(blurProg, "aQuad"),
+          uMask: gl.getUniformLocation(blurProg, "uMask"),
+          uStep: gl.getUniformLocation(blurProg, "uStep"),
+          uShift: gl.getUniformLocation(blurProg, "uShift")
+        };
+
+        function drawFrame() {
+          if (gl.isContextLost() || currentRoute !== "home") return;
+
+          computeNormals();
+
+          gl.bindBuffer(gl.ARRAY_BUFFER, posBuf);
+          gl.bufferData(gl.ARRAY_BUFFER, pos, gl.DYNAMIC_DRAW);
+
+          gl.bindBuffer(gl.ARRAY_BUFFER, normBuf);
+          gl.bufferData(gl.ARRAY_BUFFER, normals, gl.DYNAMIC_DRAW);
+
+          gl.bindFramebuffer(gl.FRAMEBUFFER, shadowFBO);
+          gl.viewport(0, 0, shadowW, shadowH);
+          gl.disable(gl.DEPTH_TEST);
+          gl.disable(gl.BLEND);
+          gl.disable(gl.CULL_FACE);
+          gl.clearColor(0, 0, 0, 0);
+          gl.clear(gl.COLOR_BUFFER_BIT);
+
+          gl.useProgram(maskProg);
+          gl.uniform3f(maskLoc.uR0, R0x, R0y, R0z);
+          gl.uniform3f(maskLoc.uR1, R1x, R1y, R1z);
+          gl.uniform3f(maskLoc.uR2, R2x, R2y, R2z);
+          gl.uniform1f(maskLoc.uCam, CAM);
+          gl.uniform1f(maskLoc.uZoom, zoom);
+          gl.uniform1f(maskLoc.uAspect, aspectRatio);
+          gl.uniform2f(maskLoc.uCenter, cx, cy);
+
+          gl.bindBuffer(gl.ARRAY_BUFFER, posBuf);
+          gl.enableVertexAttribArray(maskLoc.aPos);
+          gl.vertexAttribPointer(maskLoc.aPos, 3, gl.FLOAT, false, 0, 0);
+
+          gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, idxBuf);
+          gl.drawElements(gl.TRIANGLES, indices.length, gl.UNSIGNED_SHORT, 0);
+          gl.disableVertexAttribArray(maskLoc.aPos);
+
+          gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+          gl.viewport(0, 0, canvas.width, canvas.height);
+          gl.clearColor(0, 0, 0, 0);
+          gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+
+          gl.enable(gl.BLEND);
+          gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+          gl.useProgram(blurProg);
+
+          const spacing = 0.9 + 1.5 * zoom * (heroH / 724);
+          gl.uniform2f(blurLoc.uStep, spacing / shadowW, spacing / shadowH);
+          gl.uniform2f(blurLoc.uShift, (-0.012 * zoom) / aspectRatio, -0.045 * zoom);
+
+          gl.activeTexture(gl.TEXTURE0);
+          gl.bindTexture(gl.TEXTURE_2D, shadowTex);
+          gl.uniform1i(blurLoc.uMask, 0);
+
+          gl.bindBuffer(gl.ARRAY_BUFFER, quadBuf);
+          gl.enableVertexAttribArray(blurLoc.aQuad);
+          gl.vertexAttribPointer(blurLoc.aQuad, 2, gl.FLOAT, false, 0, 0);
+          gl.drawArrays(gl.TRIANGLES, 0, 3);
+          gl.disableVertexAttribArray(blurLoc.aQuad);
+
+          gl.disable(gl.BLEND);
+          gl.enable(gl.DEPTH_TEST);
+          gl.depthFunc(gl.LEQUAL);
+
+          gl.useProgram(clothProg);
+          gl.uniform3f(clothLoc.uR0, R0x, R0y, R0z);
+          gl.uniform3f(clothLoc.uR1, R1x, R1y, R1z);
+          gl.uniform3f(clothLoc.uR2, R2x, R2y, R2z);
+          gl.uniform1f(clothLoc.uCam, CAM);
+          gl.uniform1f(clothLoc.uZoom, zoom);
+          gl.uniform1f(clothLoc.uAspect, aspectRatio);
+          gl.uniform2f(clothLoc.uCenter, cx, cy);
+          gl.uniform1f(clothLoc.uHasTex, hasTex);
+
+          gl.activeTexture(gl.TEXTURE0);
+          gl.bindTexture(gl.TEXTURE_2D, clothTex);
+          gl.uniform1i(clothLoc.uTex, 0);
+
+          gl.bindBuffer(gl.ARRAY_BUFFER, posBuf);
+          gl.enableVertexAttribArray(clothLoc.aPos);
+          gl.vertexAttribPointer(clothLoc.aPos, 3, gl.FLOAT, false, 0, 0);
+
+          gl.bindBuffer(gl.ARRAY_BUFFER, normBuf);
+          gl.enableVertexAttribArray(clothLoc.aNorm);
+          gl.vertexAttribPointer(clothLoc.aNorm, 3, gl.FLOAT, false, 0, 0);
+
+          gl.bindBuffer(gl.ARRAY_BUFFER, uvBuf);
+          gl.enableVertexAttribArray(clothLoc.aUv);
+          gl.vertexAttribPointer(clothLoc.aUv, 2, gl.FLOAT, false, 0, 0);
+
+          gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, idxBuf);
+          gl.drawElements(gl.TRIANGLES, indices.length, gl.UNSIGNED_SHORT, 0);
+
+          gl.disableVertexAttribArray(clothLoc.aPos);
+          gl.disableVertexAttribArray(clothLoc.aNorm);
+          gl.disableVertexAttribArray(clothLoc.aUv);
+        }
+
+        computeView();
+        if ("ResizeObserver" in window) {
+          const ro = new ResizeObserver(function () {
+            computeView();
+            drawFrame();
+          });
+          ro.observe(hero);
+        }
+        window.addEventListener("resize", function () {
+          computeView();
+          drawFrame();
+        });
+
+        canvas.addEventListener(
+          "touchstart",
+          function (e) {
+            if (e.touches.length === 1) {
+              const t = e.touches[0];
+              if (pickPoint(t.clientX, t.clientY) >= 0) {
+                e.preventDefault();
+              }
+            }
+          },
+          { passive: false }
+        );
+
+        canvas.addEventListener(
+          "touchmove",
+          function (e) {
+            if (heldIdx >= 0) {
+              e.preventDefault();
+            }
+          },
+          { passive: false }
+        );
+
+        canvas.addEventListener("pointerdown", function (e) {
+          if (e.pointerType === "mouse" && e.button !== 0) return;
+          const hit = pickPoint(e.clientX, e.clientY);
+          if (hit < 0) return;
+          activePointerId = e.pointerId;
+          try {
+            canvas.setPointerCapture(e.pointerId);
+          } catch (_) {}
+          beginGrab(hit, e.clientX, e.clientY);
+        });
+
+        canvas.addEventListener("pointermove", function (e) {
+          if (heldIdx >= 0 && e.pointerId === activePointerId) {
+            const pt = clientToScreen(e.clientX, e.clientY);
+            pointerScreenX = pt.x;
+            pointerScreenY = pt.y;
+            return;
+          }
+          if (e.pointerType === "mouse" && heldIdx < 0) {
+            const hit = pickPoint(e.clientX, e.clientY);
+            canvas.classList.toggle("is-over", hit >= 0);
+          }
+        });
+
+        canvas.addEventListener("pointerleave", function () {
+          if (heldIdx < 0) {
+            canvas.classList.remove("is-over");
+          }
+        });
+
+        function handlePointerEnd(e) {
+          if (e.pointerId === activePointerId) {
+            releaseGrab();
+            if (e.type === "pointerup" && e.pointerType === "mouse") {
+              const hit = pickPoint(e.clientX, e.clientY);
+              canvas.classList.toggle("is-over", hit >= 0);
+            }
+          }
+        }
+
+        canvas.addEventListener("pointerup", handlePointerEnd);
+        canvas.addEventListener("pointercancel", handlePointerEnd);
+        canvas.addEventListener("lostpointercapture", function (e) {
+          if (e.pointerId === activePointerId) {
+            releaseGrab();
+          }
+        });
+
+        let rafId = 0;
+        let lastTime = 0;
+        let inView = true;
+        let contextLost = false;
+
+        function tick(now) {
+          rafId = 0;
+          if (!inView || document.hidden || contextLost || currentRoute !== "home") return;
+
+          if (!lastTime) lastTime = now;
+          const elapsed = Math.max(0, (now - lastTime) / 1000);
+          lastTime = now;
+
+          const dt = Math.min(elapsed, 1 / 30);
+          if (dt > 0) {
+            const h = dt / STEPS;
+            for (let s = 0; s < STEPS; s++) {
+              substep(h);
+            }
+          }
+
+          drawFrame();
+          rafId = requestAnimationFrame(tick);
+        }
+
+        function syncLoop() {
+          const shouldRun = inView && !document.hidden && !contextLost && currentRoute === "home";
+          if (shouldRun && !rafId) {
+            lastTime = 0;
+            rafId = requestAnimationFrame(tick);
+          } else if (!shouldRun && rafId) {
+            cancelAnimationFrame(rafId);
+            rafId = 0;
+          }
+        }
+
+        window.__clothSync = function () {
+          computeView();
+          drawFrame();
+          syncLoop();
+        };
+
+        if ("IntersectionObserver" in window) {
+          const io = new IntersectionObserver(
+            function (entries) {
+              if (entries[0]) {
+                inView = entries[0].isIntersecting;
+                syncLoop();
+              }
+            },
+            { threshold: 0 }
+          );
+          io.observe(hero);
+        }
+
+        document.addEventListener("visibilitychange", syncLoop);
+
+        canvas.addEventListener("webglcontextlost", function (e) {
+          e.preventDefault();
+          contextLost = true;
+          syncLoop();
+          failFallback();
+        });
+
+        // Draw uploaded image onto a 1024x1024 power-of-two canvas for WebGL 1 mipmaps
+        const img = new Image();
+        img.onload = function () {
+          if (gl.isContextLost()) return;
+
+          const pot = document.createElement("canvas");
+          pot.width = 1024;
+          pot.height = 1024;
+          const ctx2d = pot.getContext("2d");
+          ctx2d.fillStyle = "#000000";
+          ctx2d.fillRect(0, 0, 1024, 1024);
+          const fitScale = Math.min(1024 / img.naturalWidth, 1024 / img.naturalHeight) * 1.1;
+          const dw = img.naturalWidth * fitScale;
+          const dh = img.naturalHeight * fitScale;
+          const dx = (1024 - dw) / 2;
+          const dy = (1024 - dh) / 2 - 12;
+          ctx2d.drawImage(img, dx, dy, dw, dh);
+
+          gl.bindTexture(gl.TEXTURE_2D, clothTex);
+          gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, 0);
+          gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, pot);
+          gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+          gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+          gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+          gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR);
+          gl.generateMipmap(gl.TEXTURE_2D);
+
+          const aniso =
+            gl.getExtension("EXT_texture_filter_anisotropic") ||
+            gl.getExtension("MOZ_EXT_texture_filter_anisotropic") ||
+            gl.getExtension("WEBKIT_EXT_texture_filter_anisotropic");
+          if (aniso) {
+            const maxAniso = gl.getParameter(aniso.MAX_TEXTURE_MAX_ANISOTROPY_EXT);
+            gl.texParameterf(
+              gl.TEXTURE_2D,
+              aniso.TEXTURE_MAX_ANISOTROPY_EXT,
+              Math.min(8, maxAniso)
+            );
+          }
+
+          hasTex = 1;
+          drawFrame();
+        };
+        img.onerror = function () {
+          contextLost = true;
+          syncLoop();
+          failFallback();
+        };
+        img.src = IMAGE_URL;
+
+        drawFrame();
+        syncLoop();
+      })();
+    </script>
+  </body>
+</html>
